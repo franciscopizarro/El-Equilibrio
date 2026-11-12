@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="PlayerMotionSettings" format=3 uid="uid://drm48q24uwjk8"]
+
+[ext_resource type="Script" uid="uid://bkuh2v6uohqso" path="res://scripts/player_motion_settings.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+impulso_salto = -380.0

@@ -1,0 +1,474 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/water_temple.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_scj6k"]
+size = Vector2(2000, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lanbl"]
+size = Vector2(40, 800)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m0e1k"]
+size = Vector2(40, 800)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_skcbf"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hge35"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ch4ej"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hnf4s"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mp3ac"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_74cqr"]
+size = Vector2(120, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wobu2"]
+size = Vector2(420, 26)
+
+[node name="TemploZona" type="Node2D" unique_id=1280235496]
+script = ExtResource("1")
+zone_id = "santuario"
+zone_title = "El Santuario Sumergido"
+
+[node name="PuntoEntradaJugador" type="Marker2D" parent="." unique_id=1519600363]
+position = Vector2(140, 620)
+
+[node name="ConfiguracionCamara" type="Camera2D" parent="." unique_id=1349716340]
+enabled = false
+zoom = Vector2(1.5, 1.5)
+limit_left = 0
+limit_top = 180
+limit_right = 2000
+limit_bottom = 800
+
+[node name="FondoTemplo" type="Polygon2D" parent="." unique_id=371450971]
+z_index = -10
+color = Color(0.0627451, 0.11372549, 0.16078432, 1)
+polygon = PackedVector2Array(0, -100, 2000, -100, 2000, 900, 0, 900)
+
+[node name="@Polygon2D@60" type="Polygon2D" parent="." unique_id=1549446866]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(80, 200, 140, 200, 140, 720, 80, 720)
+
+[node name="Texto_469694356" type="Label" parent="." unique_id=1246432261]
+offset_left = 95.0
+offset_top = 280.0
+offset_right = 95.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@61" type="Polygon2D" parent="." unique_id=1291478600]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(260, 200, 320, 200, 320, 720, 260, 720)
+
+[node name="Texto_3718352740" type="Label" parent="." unique_id=772734228]
+offset_left = 275.0
+offset_top = 280.0
+offset_right = 275.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@62" type="Polygon2D" parent="." unique_id=2127022419]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(440, 200, 500, 200, 500, 720, 440, 720)
+
+[node name="Texto_444131236" type="Label" parent="." unique_id=1571692323]
+offset_left = 455.0
+offset_top = 280.0
+offset_right = 455.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@63" type="Polygon2D" parent="." unique_id=2108184904]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(620, 200, 680, 200, 680, 720, 620, 720)
+
+[node name="Texto_1464877028" type="Label" parent="." unique_id=1763391518]
+offset_left = 635.0
+offset_top = 280.0
+offset_right = 635.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@64" type="Polygon2D" parent="." unique_id=326177174]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(800, 200, 860, 200, 860, 720, 800, 720)
+
+[node name="Texto_2485622820" type="Label" parent="." unique_id=1561060340]
+offset_left = 815.0
+offset_top = 280.0
+offset_right = 815.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@65" type="Polygon2D" parent="." unique_id=644619665]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(980, 200, 1040, 200, 1040, 720, 980, 720)
+
+[node name="Texto_1797360813" type="Label" parent="." unique_id=1139403837]
+offset_left = 995.0
+offset_top = 280.0
+offset_right = 995.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@66" type="Polygon2D" parent="." unique_id=19953611]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1160, 200, 1220, 200, 1220, 720, 1160, 720)
+
+[node name="Texto_3887460628" type="Label" parent="." unique_id=816556319]
+offset_left = 1175.0
+offset_top = 280.0
+offset_right = 1175.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@67" type="Polygon2D" parent="." unique_id=2145456227]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1340, 200, 1400, 200, 1400, 720, 1340, 720)
+
+[node name="Texto_613239124" type="Label" parent="." unique_id=1302399993]
+offset_left = 1355.0
+offset_top = 280.0
+offset_right = 1355.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@68" type="Polygon2D" parent="." unique_id=1205083898]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1520, 200, 1580, 200, 1580, 720, 1520, 720)
+
+[node name="Texto_1633984916" type="Label" parent="." unique_id=1168840639]
+offset_left = 1535.0
+offset_top = 280.0
+offset_right = 1535.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@69" type="Polygon2D" parent="." unique_id=1199566555]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1700, 200, 1760, 200, 1760, 720, 1700, 720)
+
+[node name="Texto_2654730708" type="Label" parent="." unique_id=451482898]
+offset_left = 1715.0
+offset_top = 280.0
+offset_right = 1715.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@70" type="Polygon2D" parent="." unique_id=610377571]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1880, 200, 1940, 200, 1940, 720, 1880, 720)
+
+[node name="Texto_1966468701" type="Label" parent="." unique_id=972402571]
+offset_left = 1895.0
+offset_top = 280.0
+offset_right = 1895.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="Suelo" type="StaticBody2D" parent="." unique_id=293902684]
+position = Vector2(0, 620)
+collision_mask = 0
+
+[node name="@CollisionShape2D@71" type="CollisionShape2D" parent="Suelo" unique_id=179771384]
+position = Vector2(1000, 70)
+shape = SubResource("RectangleShape2D_scj6k")
+
+[node name="@Polygon2D@72" type="Polygon2D" parent="Suelo" unique_id=1487542247]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 2000, 0, 2000, 140, 0, 140)
+
+[node name="@Line2D@73" type="Line2D" parent="Suelo" unique_id=944264998]
+points = PackedVector2Array(0, 0, 2000, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="LimiteOeste" type="StaticBody2D" parent="." unique_id=1824605410]
+position = Vector2(-40, 0)
+collision_mask = 0
+
+[node name="@CollisionShape2D@74" type="CollisionShape2D" parent="LimiteOeste" unique_id=916822541]
+position = Vector2(20, 400)
+shape = SubResource("RectangleShape2D_lanbl")
+
+[node name="@Polygon2D@75" type="Polygon2D" parent="LimiteOeste" unique_id=1582631570]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 40, 0, 40, 800, 0, 800)
+
+[node name="@Line2D@76" type="Line2D" parent="LimiteOeste" unique_id=263045725]
+points = PackedVector2Array(0, 0, 40, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="LimiteEste" type="StaticBody2D" parent="." unique_id=1656938055]
+position = Vector2(2000, 0)
+collision_mask = 0
+
+[node name="@CollisionShape2D@77" type="CollisionShape2D" parent="LimiteEste" unique_id=1923813097]
+position = Vector2(20, 400)
+shape = SubResource("RectangleShape2D_m0e1k")
+
+[node name="@Polygon2D@78" type="Polygon2D" parent="LimiteEste" unique_id=912676058]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 40, 0, 40, 800, 0, 800)
+
+[node name="@Line2D@79" type="Line2D" parent="LimiteEste" unique_id=2052458099]
+points = PackedVector2Array(0, 0, 40, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="Texto_1863772396" type="Label" parent="." unique_id=852127265]
+offset_left = 45.0
+offset_top = 520.0
+offset_right = 45.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Péndulos"
+
+[node name="Mecanismo_puerta_pendulos" type="Polygon2D" parent="." unique_id=182752939]
+position = Vector2(110, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-35, 0, -35, -90, 35, -90, 35, 0, 25, 0, 25, -75, -25, -75, -25, 0)
+
+[node name="Texto_2545691134" type="Label" parent="." unique_id=1792616652]
+offset_left = 465.0
+offset_top = 520.0
+offset_right = 465.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Válvula · eleva el agua dos veces"
+
+[node name="Mecanismo_valvula" type="Polygon2D" parent="." unique_id=385156023]
+position = Vector2(530, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-20, 0, -20, -45, 0, -65, 20, -45, 20, 0)
+
+[node name="Texto_576809216" type="Label" parent="." unique_id=411362001]
+offset_left = 695.0
+offset_top = 520.0
+offset_right = 695.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Altar del agua"
+
+[node name="Mecanismo_agua" type="Polygon2D" parent="." unique_id=456046155]
+position = Vector2(760, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-20, 0, -20, -45, 0, -65, 20, -45, 20, 0)
+
+[node name="EscaleraFlotante0" type="StaticBody2D" parent="." unique_id=1375779726]
+visible = false
+position = Vector2(880, 580)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@80" type="CollisionShape2D" parent="EscaleraFlotante0" unique_id=1581973785]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_skcbf")
+one_way_collision = true
+
+[node name="@Polygon2D@81" type="Polygon2D" parent="EscaleraFlotante0" unique_id=1265573933]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@82" type="Line2D" parent="EscaleraFlotante0" unique_id=271001718]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="EscaleraFlotante1" type="StaticBody2D" parent="." unique_id=595106830]
+visible = false
+position = Vector2(990, 540)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@83" type="CollisionShape2D" parent="EscaleraFlotante1" unique_id=1548753762]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_hge35")
+one_way_collision = true
+
+[node name="@Polygon2D@84" type="Polygon2D" parent="EscaleraFlotante1" unique_id=244552105]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@85" type="Line2D" parent="EscaleraFlotante1" unique_id=75058463]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="EscaleraFlotante2" type="StaticBody2D" parent="." unique_id=1264137687]
+visible = false
+position = Vector2(1100, 500)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@86" type="CollisionShape2D" parent="EscaleraFlotante2" unique_id=480076125]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_ch4ej")
+one_way_collision = true
+
+[node name="@Polygon2D@87" type="Polygon2D" parent="EscaleraFlotante2" unique_id=1589374670]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@88" type="Line2D" parent="EscaleraFlotante2" unique_id=313025211]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="EscaleraFlotante3" type="StaticBody2D" parent="." unique_id=1480870123]
+visible = false
+position = Vector2(1210, 460)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@89" type="CollisionShape2D" parent="EscaleraFlotante3" unique_id=1929015707]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_hnf4s")
+one_way_collision = true
+
+[node name="@Polygon2D@90" type="Polygon2D" parent="EscaleraFlotante3" unique_id=262241363]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@91" type="Line2D" parent="EscaleraFlotante3" unique_id=737231848]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="EscaleraFlotante4" type="StaticBody2D" parent="." unique_id=1200191955]
+visible = false
+position = Vector2(1320, 420)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@92" type="CollisionShape2D" parent="EscaleraFlotante4" unique_id=591604863]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_mp3ac")
+one_way_collision = true
+
+[node name="@Polygon2D@93" type="Polygon2D" parent="EscaleraFlotante4" unique_id=1686590814]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@94" type="Line2D" parent="EscaleraFlotante4" unique_id=1336466504]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="EscaleraFlotante5" type="StaticBody2D" parent="." unique_id=1631607086]
+visible = false
+position = Vector2(1430, 380)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@95" type="CollisionShape2D" parent="EscaleraFlotante5" unique_id=438425054]
+position = Vector2(60, 9)
+shape = SubResource("RectangleShape2D_74cqr")
+one_way_collision = true
+
+[node name="@Polygon2D@96" type="Polygon2D" parent="EscaleraFlotante5" unique_id=734639288]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 120, 0, 120, 18, 0, 18)
+
+[node name="@Line2D@97" type="Line2D" parent="EscaleraFlotante5" unique_id=1084607231]
+points = PackedVector2Array(0, 0, 120, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="Balcon" type="StaticBody2D" parent="." unique_id=106352155]
+position = Vector2(1520, 380)
+collision_mask = 0
+
+[node name="@CollisionShape2D@98" type="CollisionShape2D" parent="Balcon" unique_id=477765800]
+position = Vector2(210, 13)
+shape = SubResource("RectangleShape2D_wobu2")
+
+[node name="@Polygon2D@99" type="Polygon2D" parent="Balcon" unique_id=910186931]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 420, 0, 420, 26, 0, 26)
+
+[node name="@Line2D@100" type="Line2D" parent="Balcon" unique_id=500074786]
+points = PackedVector2Array(0, 0, 420, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="Texto_138342894" type="Label" parent="." unique_id=831808037]
+offset_left = 1735.0
+offset_top = 280.0
+offset_right = 1735.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Cámara de los Ecos"
+
+[node name="Mecanismo_puerta_ecos" type="Polygon2D" parent="." unique_id=17361536]
+position = Vector2(1800, 380)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-35, 0, -35, -90, 35, -90, 35, 0, 25, 0, 25, -75, -25, -75, -25, 0)

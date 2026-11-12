@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://5g71lcegropc"]
+
+[ext_resource type="Script" uid="uid://bknwvrhun8f85" path="res://scripts/world_item.gd" id="1_world_item"]
+[ext_resource type="Texture2D" uid="uid://cqutcamlpxys0" path="res://assets/items/FrutaSagrada/fruta sagrada.png" id="2_lsj5e"]
+[ext_resource type="Resource" uid="uid://diosrn28a74s0" path="res://data/items/fruta_espiritual.tres" id="3_item_definition"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pickup"]
+radius = 100.0
+
+[node name="FrutaSagrada" type="Node2D" unique_id=772566405]
+script = ExtResource("1_world_item")
+ficha_objeto = ExtResource("3_item_definition")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1671985066]
+position = Vector2(0, -20)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_lsj5e")
+region_enabled = true
+region_rect = Rect2(0, 25.5, 111, 134)
+
+[node name="ZonaRecogida" type="Area2D" parent="." unique_id=1209571674]
+collision_layer = 0
+collision_mask = 2
+
+[node name="Forma" type="CollisionShape2D" parent="ZonaRecogida" unique_id=694839972]
+position = Vector2(1, -6)
+shape = SubResource("CircleShape2D_pickup")

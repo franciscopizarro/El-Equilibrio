@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://04ocgh5ovy7m"]
+
+[ext_resource type="Script" uid="uid://bhxsqhnb2r6c0" path="res://scripts/valley_parallax.gd" id="1_parallax"]
+[ext_resource type="Texture2D" uid="uid://nh1fu1o482d2" path="res://assets/environment/parallax_fondo_lejano.png" id="2_far"]
+[ext_resource type="Texture2D" uid="uid://cvuscdjwdgn35" path="res://assets/environment/parallax_bosque_intermedio.png" id="3_middle"]
+
+[node name="CapasDeParalaje" type="Node2D" unique_id=1150903558]
+z_index = -20
+script = ExtResource("1_parallax")
+
+[node name="CieloBase" type="Polygon2D" parent="." unique_id=1381060219]
+z_index = -5
+color = Color(0.4745098, 0.72156864, 0.7411765, 1)
+polygon = PackedVector2Array(-5400, -1600, 10800, -1600, 10800, 2400, -5400, 2400)
+
+[node name="FondoLejano" type="Node2D" parent="." unique_id=1581844660]
+
+[node name="Sprite" type="Sprite2D" parent="FondoLejano" unique_id=519273699]
+position = Vector2(14.999998, -360)
+scale = Vector2(1.132832, 1.132832)
+texture = ExtResource("2_far")
+centered = false
+
+[node name="BosqueIntermedio" type="Node2D" parent="." unique_id=1789506004]
+z_index = 6
+
+[node name="Sprite" type="Sprite2D" parent="BosqueIntermedio" unique_id=897014984]
+position = Vector2(-295, -461)
+scale = Vector2(1.4457636, 1.4457636)
+texture = ExtResource("3_middle")
+centered = false

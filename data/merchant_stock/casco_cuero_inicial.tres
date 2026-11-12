@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="EntradaStockComerciante" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/merchant_stock_entry.gd" id="1_entry_script"]
+[ext_resource type="Resource" uid="uid://rwdhf1syua1p" path="res://data/items/casco_cuero.tres" id="2_helmet"]
+
+[resource]
+script = ExtResource("1_entry_script")
+ficha_objeto = ExtResource("2_helmet")
+cantidad = 3

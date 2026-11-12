@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/personalidad_npc.gd" id="1"]
+[ext_resource type="Resource" path="res://data/personalidades/equilibrado.tres" id="2"]
+[node name="Personalidad" type="Node"]
+script = ExtResource("1")
+perfil = ExtResource("2")
+
+[node name="Intencion" type="Label" parent="."]
+visible = false
+z_index = 21
+offset_left = -175.0
+offset_top = -135.0
+offset_right = 175.0
+offset_bottom = -85.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+theme_override_colors/font_color = Color(1, 0.55, 0.2, 1)
+theme_override_colors/font_shadow_color = Color(0.02, 0.01, 0, 1)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+horizontal_alignment = 1
+autowrap_mode = 2

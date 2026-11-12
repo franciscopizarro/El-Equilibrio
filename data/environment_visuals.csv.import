@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://jnu0m64ohshq"
+
+[deps]
+
+files=["res://data/environment_visuals.category.translation", "res://data/environment_visuals.variant.translation", "res://data/environment_visuals.resource.translation", "res://data/environment_visuals.asset.translation", "res://data/environment_visuals.parent.translation", "res://data/environment_visuals.source.translation", "res://data/environment_visuals.status.translation", "res://data/environment_visuals.temporary.translation", "res://data/environment_visuals.notes.translation"]
+
+source_file="res://data/environment_visuals.csv"
+dest_files=["res://data/environment_visuals.category.translation", "res://data/environment_visuals.variant.translation", "res://data/environment_visuals.resource.translation", "res://data/environment_visuals.asset.translation", "res://data/environment_visuals.parent.translation", "res://data/environment_visuals.source.translation", "res://data/environment_visuals.status.translation", "res://data/environment_visuals.temporary.translation", "res://data/environment_visuals.notes.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

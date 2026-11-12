@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://djstudjvc28bo"]
+
+[ext_resource type="Script" uid="uid://nr2p8cv02xhd" path="res://scripts/enemy.gd" id="1_npc_script"]
+[ext_resource type="Script" uid="uid://cnw4uyub1jqpv" path="res://scripts/actor_visual.gd" id="2_actor_visual_script"]
+[ext_resource type="SpriteFrames" uid="uid://dgjl2cvcfqlqb" path="res://assets/characters/npc/lpc/npc_frames.tres" id="3_npc_frames"]
+[ext_resource type="Script" uid="uid://cd3hm7oo3jxew" path="res://scripts/visibility_culled_animated_sprite.gd" id="4_culled_sprite_script"]
+[ext_resource type="Script" uid="uid://bthvpacser5rd" path="res://scripts/npc_level_damage.gd" id="5_level_damage_script"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/vida_social_npc.tscn" id="6_social"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/diario_npc.tscn" id="7_diario"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/personalidad_npc.tscn" id="8_personalidad"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/movimiento_autonomo_npc.tscn" id="9_movimiento"]
+
+[ext_resource type="Script" path="res://scripts/diagnostico_npc.gd" id="10_diagnostico"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_npc"]
+radius = 18.0
+height = 75.0
+
+[node name="NPC_1" type="CharacterBody2D" unique_id=1646602912]
+z_index = 3
+collision_layer = 0
+script = ExtResource("1_npc_script")
+vida_maxima = 50.0
+velocidad_movimiento = 88.0
+danio_ataque = 12.0
+
+[node name="ColisionCuerpo" type="CollisionShape2D" parent="." unique_id=1866450743]
+position = Vector2(0, -33.5)
+shape = SubResource("CapsuleShape2D_npc")
+
+[node name="Presentacion" type="Node2D" parent="." unique_id=997905787]
+script = ExtResource("2_actor_visual_script")
+sprite_frames = ExtResource("3_npc_frames")
+sprite_offset = Vector2(-48, -75.5)
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Presentacion" unique_id=343050007]
+texture_filter = 1
+position = Vector2(-47, -91)
+scale = Vector2(1.5, 1.5)
+sprite_frames = ExtResource("3_npc_frames")
+animation = &"idle"
+centered = false
+script = ExtResource("4_culled_sprite_script")
+
+[node name="AjusteDanioPorNivel" type="Node" parent="." unique_id=375175771]
+script = ExtResource("5_level_damage_script")
+
+[node name="VidaSocial" parent="." instance=ExtResource("6_social")]
+
+[node name="Diario" parent="." instance=ExtResource("7_diario")]
+
+[node name="Personalidad" parent="." instance=ExtResource("8_personalidad")]
+
+[node name="MovimientoAutonomo" parent="." instance=ExtResource("9_movimiento")]
+
+[node name="Diagnostico" type="Node2D" parent="."]
+z_index = 25
+script = ExtResource("10_diagnostico")

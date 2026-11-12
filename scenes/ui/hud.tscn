@@ -1,0 +1,413 @@
+[gd_scene format=3 uid="uid://clvrrmktlf77"]
+
+[ext_resource type="Script" uid="uid://xg3i8nokv3av" path="res://scripts/game_hud.gd" id="1_hud_script"]
+[ext_resource type="PackedScene" path="res://scenes/ui/inventory_screen.tscn" id="2_inventory"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/hud/medallon_guardian.png" id="3_emblem"]
+[ext_resource type="Texture2D" path="res://assets/ui/hud/aro_control.png" id="5_ring"]
+[ext_resource type="Script" path="res://scripts/hud_bar_frame.gd" id="4_bar_frame"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/indicador_pociones.tscn" id="6_pociones"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/dialogos_ambientales.tscn" id="7_ambientales"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/pantalla_reconciliacion.tscn" id="8_reconciliacion"]
+
+[sub_resource type="StyleBoxTexture" id="MagicWheelStyle"]
+texture = ExtResource("5_ring")
+
+[sub_resource type="StyleBoxTexture" id="MagicSlotStyle"]
+texture = ExtResource("5_ring")
+
+[sub_resource type="StyleBoxFlat" id="ChoiceYesStyle"]
+bg_color = Color(0.106, 0.169, 0.204, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.333, 0.792, 0.729, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="ChoiceNoStyle"]
+bg_color = Color(0.106, 0.169, 0.204, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.749, 0.608, 0.392, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[node name="HUD" type="CanvasLayer" unique_id=1222512123]
+script = ExtResource("1_hud_script")
+
+[node name="Interfaz" type="Control" parent="." unique_id=734985276]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Titulo" type="Label" parent="Interfaz" unique_id=364881704]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 10.0
+offset_right = 450.0
+offset_bottom = 28.0
+theme_override_colors/font_color = Color(0.949, 0.875, 0.69, 1)
+theme_override_font_sizes/font_size = 12
+text = "NAHUI  ·  GUARDIÁN DEL VALLE"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="EtiquetaVida" type="Label" parent="Interfaz" unique_id=72081448]
+layout_mode = 1
+offset_left = 430.0
+offset_top = 32.0
+offset_right = 560.0
+offset_bottom = 52.0
+theme_override_colors/font_color = Color(0.906, 0.847, 0.753, 1)
+theme_override_font_sizes/font_size = 12
+text = "VIDA"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="FondoVida" type="ColorRect" parent="Interfaz" unique_id=2092142218]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 36.0
+offset_right = 414.0
+offset_bottom = 50.0
+mouse_filter = 2
+color = Color(0.298, 0.2, 0.227, 1)
+script = ExtResource("4_bar_frame")
+
+[node name="BarraVida" type="ColorRect" parent="Interfaz" unique_id=17244524]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 36.0
+offset_right = 414.0
+offset_bottom = 50.0
+mouse_filter = 2
+color = Color(0.68, 0.16, 0.15, 1)
+
+[node name="EtiquetaAliento" type="Label" parent="Interfaz" unique_id=858934273]
+layout_mode = 1
+offset_left = 406.0
+offset_top = 80.0
+offset_right = 540.0
+offset_bottom = 100.0
+theme_override_colors/font_color = Color(0.906, 0.847, 0.753, 1)
+theme_override_font_sizes/font_size = 12
+text = "ALIENTO"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="FondoAliento" type="ColorRect" parent="Interfaz" unique_id=1101411099]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 86.0
+offset_right = 390.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0.161, 0.224, 0.247, 1)
+script = ExtResource("4_bar_frame")
+
+[node name="BarraAliento" type="ColorRect" parent="Interfaz" unique_id=62827274]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 86.0
+offset_right = 390.0
+offset_bottom = 96.0
+mouse_filter = 2
+color = Color(0.35, 0.62, 0.25, 1)
+
+[node name="EtiquetaMana" type="Label" parent="Interfaz" unique_id=1768555500]
+layout_mode = 1
+offset_left = 386.0
+offset_top = 56.0
+offset_right = 520.0
+offset_bottom = 76.0
+theme_override_colors/font_color = Color(0.906, 0.847, 0.753, 1)
+theme_override_font_sizes/font_size = 12
+text = "MANÁ"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="FondoMana" type="ColorRect" parent="Interfaz" unique_id=1158727066]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 62.0
+offset_right = 370.0
+offset_bottom = 72.0
+mouse_filter = 2
+color = Color(0.161, 0.224, 0.247, 1)
+script = ExtResource("4_bar_frame")
+
+[node name="BarraMana" type="ColorRect" parent="Interfaz" unique_id=1101543877]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 62.0
+offset_right = 370.0
+offset_bottom = 72.0
+mouse_filter = 2
+color = Color(0.396, 0.663, 0.91, 1)
+
+[node name="Oro" type="Label" parent="Interfaz" unique_id=891347063]
+layout_mode = 1
+theme_override_colors/font_color = Color(0.949, 0.875, 0.69, 1)
+theme_override_font_sizes/font_size = 14
+text = "ORO: 0"
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -190.0
+offset_right = -24.0
+offset_top = -65.0
+offset_bottom = -41.0
+horizontal_alignment = 2
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="Nivel" type="Label" parent="Interfaz" unique_id=2138093111]
+layout_mode = 1
+theme_override_colors/font_color = Color(0.949, 0.875, 0.69, 1)
+theme_override_font_sizes/font_size = 14
+text = "NIVEL: 1"
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -190.0
+offset_right = -24.0
+offset_top = -40.0
+offset_bottom = -16.0
+horizontal_alignment = 2
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="Memoria" type="Label" parent="Interfaz" unique_id=1546317264]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 106.0
+offset_right = 650.0
+offset_bottom = 124.0
+theme_override_colors/font_color = Color(0.71, 0.831, 0.737, 1)
+theme_override_font_sizes/font_size = 12
+text = "MEMORIA DEL VALLE  ·  EQUILIBRIO"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="Maestria" type="Label" parent="Interfaz" unique_id=784672238]
+layout_mode = 1
+offset_left = 110.0
+offset_top = 125.0
+offset_right = 700.0
+offset_bottom = 143.0
+theme_override_colors/font_color = Color(0.894, 0.788, 0.569, 1)
+theme_override_font_sizes/font_size = 12
+text = "MAESTRÍA  ·  ESPADA 0 XP   /   ESPÍRITU 0 XP"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="IndicacionesTeclado" type="Label" parent="Interfaz" unique_id=999254537]
+layout_mode = 1
+offset_left = 290.0
+offset_top = 676.0
+offset_right = 1010.0
+offset_bottom = 703.0
+theme_override_colors/font_color = Color(0.835, 0.812, 0.749, 1)
+theme_override_font_sizes/font_size = 11
+text = "A/D mover   ·   ESPACIO saltar   ·   J espada   ·   1–4 magia   ·   K lanzar   ·   E interactuar   ·   I inventario"
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="SelectorMagia" type="Control" parent="Interfaz" unique_id=1065249850]
+layout_mode = 1
+anchors_preset = 0
+mouse_filter = 2
+
+[node name="Centro" type="Panel" parent="Interfaz/SelectorMagia" unique_id=1751696028]
+layout_mode = 1
+offset_left = 1164.0
+offset_top = 61.0
+offset_right = 1224.0
+offset_bottom = 121.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("MagicWheelStyle")
+
+[node name="Ranura1" type="Button" parent="Interfaz/SelectorMagia" unique_id=1830846872]
+layout_mode = 1
+offset_left = 1171.0
+offset_top = 11.0
+offset_right = 1217.0
+offset_bottom = 57.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("MagicSlotStyle")
+theme_override_styles/hover = SubResource("MagicSlotStyle")
+
+[node name="Ranura2" type="Button" parent="Interfaz/SelectorMagia" unique_id=411619765]
+layout_mode = 1
+offset_left = 1228.0
+offset_top = 68.0
+offset_right = 1274.0
+offset_bottom = 114.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("MagicSlotStyle")
+theme_override_styles/hover = SubResource("MagicSlotStyle")
+
+[node name="Ranura3" type="Button" parent="Interfaz/SelectorMagia" unique_id=1077266297]
+layout_mode = 1
+offset_left = 1171.0
+offset_top = 125.0
+offset_right = 1217.0
+offset_bottom = 171.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("MagicSlotStyle")
+theme_override_styles/hover = SubResource("MagicSlotStyle")
+
+[node name="Ranura4" type="Button" parent="Interfaz/SelectorMagia" unique_id=590524663]
+layout_mode = 1
+offset_left = 1114.0
+offset_top = 68.0
+offset_right = 1160.0
+offset_bottom = 114.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("MagicSlotStyle")
+theme_override_styles/hover = SubResource("MagicSlotStyle")
+
+[node name="NombreMagiaSeleccionada" type="Label" parent="Interfaz/SelectorMagia" unique_id=948504432]
+layout_mode = 1
+offset_left = 1156.0
+offset_top = 81.0
+offset_right = 1232.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0.906, 0.847, 0.753, 1)
+theme_override_font_sizes/font_size = 10
+text = "MAGIA"
+horizontal_alignment = 1
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="MarcoDialogo" type="ColorRect" parent="Interfaz" unique_id=1904101767]
+visible = false
+layout_mode = 1
+offset_left = 295.0
+offset_top = 475.0
+offset_right = 985.0
+offset_bottom = 630.0
+mouse_filter = 2
+color = Color(0.635, 0.529, 0.365, 1)
+
+[node name="PanelDialogo" type="ColorRect" parent="Interfaz" unique_id=1869228914]
+visible = false
+layout_mode = 1
+offset_left = 299.0
+offset_top = 479.0
+offset_right = 981.0
+offset_bottom = 626.0
+mouse_filter = 2
+color = Color(0.035, 0.045, 0.065, 0.97)
+
+[node name="NombreInterlocutor" type="Label" parent="Interfaz" unique_id=2045905533]
+visible = false
+layout_mode = 1
+offset_left = 325.0
+offset_top = 490.0
+offset_right = 975.0
+offset_bottom = 512.0
+theme_override_colors/font_color = Color(0.455, 0.824, 0.741, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="TextoDialogo" type="Label" parent="Interfaz" unique_id=1650333801]
+visible = false
+layout_mode = 1
+offset_left = 325.0
+offset_top = 516.0
+offset_right = 975.0
+offset_bottom = 601.0
+theme_override_colors/font_color = Color(0.945, 0.89, 0.776, 1)
+theme_override_font_sizes/font_size = 21
+autowrap_mode = 3
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="AceptarFruta" type="Button" parent="Interfaz" unique_id=1477425499]
+visible = false
+layout_mode = 1
+offset_left = 526.0
+offset_top = 583.0
+offset_right = 716.0
+offset_bottom = 619.0
+theme_override_colors/font_color = Color(0.949, 0.875, 0.69, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("ChoiceYesStyle")
+text = "SÍ, QUE LA COMA"
+
+[node name="RechazarFruta" type="Button" parent="Interfaz" unique_id=678741415]
+visible = false
+layout_mode = 1
+offset_left = 730.0
+offset_top = 583.0
+offset_right = 920.0
+offset_bottom = 619.0
+theme_override_colors/font_color = Color(0.949, 0.875, 0.69, 1)
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("ChoiceNoStyle")
+text = "NO, MEJOR NO"
+
+[node name="AvisoContextual" type="Label" parent="Interfaz" unique_id=659237417]
+visible = false
+layout_mode = 1
+offset_left = 450.0
+offset_top = 445.0
+offset_right = 900.0
+offset_bottom = 472.0
+theme_override_colors/font_color = Color(1, 0.902, 0.651, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+theme_override_colors/font_shadow_color = Color(0.015, 0.025, 0.015, 0.95)
+theme_override_constants/shadow_offset_x = 1
+theme_override_constants/shadow_offset_y = 1
+
+[node name="PantallaInventario" parent="." instance=ExtResource("2_inventory")]
+
+[node name="MedallonGuardian" type="TextureRect" parent="Interfaz"]
+offset_left = 20.0
+offset_top = 22.0
+offset_right = 96.0
+offset_bottom = 98.0
+texture = ExtResource("3_emblem")
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+texture_filter = 2
+
+
+[node name="IndicadorPociones" parent="Interfaz" instance=ExtResource("6_pociones")]
+
+[node name="DialogosAmbientales" parent="Interfaz" instance=ExtResource("7_ambientales")]
+
+[node name="Reconciliacion" parent="." instance=ExtResource("8_reconciliacion")]

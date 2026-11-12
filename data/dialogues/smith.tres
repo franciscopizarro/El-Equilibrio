@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/npc_dialogue_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id_personaje = "smith"
+clave_nombre = "NPC_SMITH_NAME"
+lineas_iniciales = Array[String]( ["NPC_SMITH_INITIAL_1", "NPC_SMITH_INITIAL_2"] )
+lineas_continuacion = Array[String]( ["NPC_SMITH_CONTINUATION_1", "NPC_SMITH_CONTINUATION_2"] )
+lineas_repeticion = Array[String]( ["NPC_SMITH_REPEAT_1"] )

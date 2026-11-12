@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/perfil_diario_npc.gd" id="1"]
+[resource]
+script = ExtResource("1")
+descripciones = {
+"rumor_fruta": "Se habla de una fruta protegida bajo la colina; sus poderes no están comprobados.",
+"rio_irregular": "El río sigue lleno, pero algunos surcos se están secando.",
+"sello_cripta": "El jefe ordenó reforzar y proteger el sello de la cripta.",
+"guardiana_enferma": "La Guardiana está enferma y lleva días sin salir del santuario.",
+"guardian_request": "La Guardiana pidió a Nahui que busque la fruta.",
+"fruit_taken": "Nahui recogió la fruta espiritual.",
+"fruit_delivered": "Nahui entregó la fruta a la Guardiana.",
+"fruit_choice_resolved": "La Guardiana y Nahui tomaron una decisión sobre la fruta.",
+"fruit_refused": "La Guardiana no comió la fruta; todavía habrá que buscar otra solución.",
+"chief_defeated": "El jefe de la aldea fue derrotado.",
+"nalo_defeated": "Nalo fue derrotado.",
+"world_corrupted": "La corrupción ha cambiado el valle.",
+"agresion_nahui": "Nahui atacó a un habitante del valle."
+}

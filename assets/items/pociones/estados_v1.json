@@ -1,0 +1,39 @@
+{
+  "liquid_hex": "#35C957",
+  "frame_size": [
+    64,
+    80
+  ],
+  "mask_pixels": 1136,
+  "states": [
+    {
+      "surface": 30,
+      "state": 100,
+      "green_pixels": 1136
+    },
+    {
+      "surface": 39,
+      "state": 75,
+      "green_pixels": 890
+    },
+    {
+      "surface": 48,
+      "state": 50,
+      "green_pixels": 554
+    },
+    {
+      "surface": 57,
+      "state": 25,
+      "green_pixels": 224
+    },
+    {
+      "surface": 66,
+      "state": 0,
+      "green_pixels": 0
+    }
+  ],
+  "sheet_size": [
+    320,
+    80
+  ]
+}

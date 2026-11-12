@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=6 format=3]
+[ext_resource type="Script" path="res://scripts/npc_profile.gd" id="1"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/villager.tres" id="2"]
+[ext_resource type="Resource" path="res://data/dialogues/smith.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/corrupted_placeholder.tres" id="4"]
+[ext_resource type="Resource" path="res://data/vida_social/aldeano_curioso.tres" id="5_social"]
+[ext_resource type="Resource" path="res://data/personalidades/vengativo.tres" id="6_reaccion"]
+[resource]
+script = ExtResource("1")
+id_personaje = "smith"
+clave_nombre = "NPC_SMITH_NAME"
+perfil_dialogo = ExtResource("3")
+perfil_visual = ExtResource("2")
+perfil_visual_corrupto = ExtResource("4")
+vida_maxima = 50.0
+velocidad_movimiento = 88.0
+danio_ataque = 12.0
+velocidad_patrulla = 42.0
+
+perfil_vida_social = ExtResource("5_social")
+
+recuerdos_iniciales = Array[String](["rumor_fruta", "sello_cripta"])
+
+perfil_reacciones = ExtResource("6_reaccion")

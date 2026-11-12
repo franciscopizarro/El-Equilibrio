@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/npc_dialogue_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id_personaje = "aldeano_generico"
+clave_nombre = "NPC_GENERIC_NAME"
+lineas_iniciales = Array[String]( ["NPC_GENERIC_INITIAL_1", "NPC_GENERIC_INITIAL_2"] )
+lineas_continuacion = Array[String]( ["NPC_GENERIC_CONTINUATION_1"] )
+lineas_repeticion = Array[String]( ["NPC_GENERIC_REPEAT_1"] )
+bandera_condicion = "fruit_taken"
+lineas_condicion = Array[String]( ["NPC_GENERIC_CONDITION_1"] )

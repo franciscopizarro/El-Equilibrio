@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "Rumores del valle"
+roles_iniciador = Array[String]([])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["rumor_fruta"])
+banderas_excluidas = Array[String]([])
+prioridad = 0
+lineas = Array[String](["Se habla mucho de la fruta que está bajo la colina.", "Cada uno cuenta algo distinto. Yo nunca la he visto.", "Yo tampoco. No sabemos si puede curar a nadie.", "Entonces habrá que tener cuidado con las promesas."])
+
+hechos_compartidos = Array[String](["rumor_fruta"])

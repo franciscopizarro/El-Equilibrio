@@ -1,0 +1,676 @@
+[gd_scene format=3 uid="uid://ddnrpagab4rf1"]
+
+[ext_resource type="Script" uid="uid://cuadygk7ecdqr" path="res://scripts/inventory_screen.gd" id="1_inventory_screen"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/panel_principal_recortado.tres" id="2_panel"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/casilla_equipo_recortado.tres" id="3_equipo"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/casilla_mochila_recortado.tres" id="4_mochila"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/marco_nahui_recortado.tres" id="5_nahui"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/boton_cerrar_recortado.tres" id="6_cerrar"]
+
+[ext_resource type="PackedScene" path="res://scenes/ui/casilla_objeto.tscn" id="7_casilla"]
+
+[node name="PantallaInventario" type="Control" unique_id=435026214 groups=["pantallas_objetos"]]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_inventory_screen")
+
+[node name="MenuAccionesObjeto" type="PopupMenu" parent="." unique_id=302710411]
+
+[node name="SombraFondo" type="ColorRect" parent="." unique_id=1097468066]
+layout_mode = 1
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0.015, 0.025, 0.04, 0.82)
+
+[node name="MarcoExterior" type="TextureRect" parent="." unique_id=1237609380]
+texture_filter = 2
+layout_mode = 1
+offset_left = 68.0
+offset_top = 34.0
+offset_right = 1212.0
+offset_bottom = 686.0
+mouse_filter = 2
+texture = ExtResource("2_panel")
+expand_mode = 1
+
+[node name="Titulo" type="Label" parent="." unique_id=1699299433]
+z_index = 2
+layout_mode = 1
+offset_left = 180.0
+offset_top = 90.0
+offset_right = 700.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.94902, 0.87451, 0.690196, 1)
+theme_override_font_sizes/font_size = 23
+text = "EQUIPO Y MOCHILA"
+
+[node name="Dinero" type="Label" parent="." unique_id=337311123]
+z_index = 2
+layout_mode = 1
+offset_left = 730.0
+offset_top = 94.0
+offset_right = 1060.0
+offset_bottom = 120.0
+theme_override_colors/font_color = Color(0.94902, 0.87451, 0.690196, 1)
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 2
+
+[node name="Cerrar" type="TextureButton" parent="." unique_id=1530855483]
+z_index = 2
+texture_filter = 2
+layout_mode = 1
+offset_left = 1080.0
+offset_top = 88.0
+offset_right = 1122.0
+offset_bottom = 130.0
+tooltip_text = "Cerrar inventario"
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("6_cerrar")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TituloEquipo" type="Label" parent="." unique_id=170826108]
+layout_mode = 1
+offset_left = 221.0
+offset_top = 129.0
+offset_right = 288.0
+offset_bottom = 153.0
+theme_override_colors/font_color = Color(0.45098, 0.843137, 0.776471, 1)
+theme_override_font_sizes/font_size = 16
+text = "EQUIPO"
+
+[node name="TituloNahui" type="Label" parent="." unique_id=1616530978]
+layout_mode = 1
+offset_left = 446.0
+offset_top = 130.0
+offset_right = 706.0
+offset_bottom = 154.0
+theme_override_colors/font_color = Color(0.45098, 0.843137, 0.776471, 1)
+theme_override_font_sizes/font_size = 16
+text = "NAHUI"
+horizontal_alignment = 1
+
+[node name="TituloMochila" type="Label" parent="." unique_id=379291020]
+layout_mode = 1
+offset_left = 906.0
+offset_top = 129.0
+offset_right = 992.0
+offset_bottom = 153.0
+theme_override_colors/font_color = Color(0.45098, 0.843137, 0.776471, 1)
+theme_override_font_sizes/font_size = 16
+text = "MOCHILA"
+
+[node name="Equipo_01_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 174.0
+offset_right = 236.0
+offset_bottom = 252.0
+
+[node name="Equipo_01_Nombre" type="Label" parent="." unique_id=1248896497]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 177.0
+offset_right = 233.0
+offset_bottom = 193.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "CASCO"
+
+[node name="Equipo_01_Estado" type="Label" parent="." unique_id=1224485108]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 232.0
+offset_right = 233.0
+offset_bottom = 249.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_02_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 174.0
+offset_right = 324.0
+offset_bottom = 252.0
+
+[node name="Equipo_02_Nombre" type="Label" parent="." unique_id=614319053]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 177.0
+offset_right = 321.0
+offset_bottom = 193.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "HOMBROS"
+
+[node name="Equipo_02_Estado" type="Label" parent="." unique_id=1153438731]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 232.0
+offset_right = 321.0
+offset_bottom = 249.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_03_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 265.0
+offset_right = 236.0
+offset_bottom = 343.0
+
+[node name="Equipo_03_Nombre" type="Label" parent="." unique_id=350032033]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 268.0
+offset_right = 233.0
+offset_bottom = 284.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "PECHO"
+
+[node name="Equipo_03_Estado" type="Label" parent="." unique_id=1714533509]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 323.0
+offset_right = 233.0
+offset_bottom = 340.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_04_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 265.0
+offset_right = 324.0
+offset_bottom = 343.0
+
+[node name="Equipo_04_Nombre" type="Label" parent="." unique_id=2016831112]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 268.0
+offset_right = 321.0
+offset_bottom = 284.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "MANOS"
+
+[node name="Equipo_04_Estado" type="Label" parent="." unique_id=377432236]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 323.0
+offset_right = 321.0
+offset_bottom = 340.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_05_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 356.0
+offset_right = 236.0
+offset_bottom = 434.0
+
+[node name="Equipo_05_Nombre" type="Label" parent="." unique_id=1500157654]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 359.0
+offset_right = 233.0
+offset_bottom = 375.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "PIERNAS"
+
+[node name="Equipo_05_Estado" type="Label" parent="." unique_id=1383840404]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 414.0
+offset_right = 233.0
+offset_bottom = 431.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_06_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 356.0
+offset_right = 324.0
+offset_bottom = 434.0
+
+[node name="Equipo_06_Nombre" type="Label" parent="." unique_id=1195691212]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 359.0
+offset_right = 321.0
+offset_bottom = 375.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "BOTAS"
+
+[node name="Equipo_06_Estado" type="Label" parent="." unique_id=1789720502]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 414.0
+offset_right = 321.0
+offset_bottom = 431.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="Equipo_07_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 158.0
+offset_top = 447.0
+offset_right = 236.0
+offset_bottom = 525.0
+
+[node name="Equipo_07_Nombre" type="Label" parent="." unique_id=560445922]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 450.0
+offset_right = 233.0
+offset_bottom = 466.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "ARMA"
+
+[node name="Equipo_07_Estado" type="Label" parent="." unique_id=1133354491]
+layout_mode = 1
+offset_left = 161.0
+offset_top = 505.0
+offset_right = 233.0
+offset_bottom = 522.0
+theme_override_colors/font_color = Color(0.94902, 0.87451, 0.690196, 1)
+theme_override_font_sizes/font_size = 12
+text = "ESPADA"
+
+[node name="Equipo_08_Casilla" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 447.0
+offset_right = 324.0
+offset_bottom = 525.0
+
+[node name="Equipo_08_Nombre" type="Label" parent="." unique_id=1688822900]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 450.0
+offset_right = 321.0
+offset_bottom = 466.0
+theme_override_colors/font_color = Color(0.721569, 0.839216, 0.792157, 1)
+theme_override_font_sizes/font_size = 12
+text = "ESCUDO"
+
+[node name="Equipo_08_Estado" type="Label" parent="." unique_id=1973594645]
+layout_mode = 1
+offset_left = 249.0
+offset_top = 505.0
+offset_right = 321.0
+offset_bottom = 522.0
+theme_override_colors/font_color = Color(0.470588, 0.529412, 0.501961, 1)
+theme_override_font_sizes/font_size = 12
+text = "VACÍO"
+
+[node name="FichaNahui" type="TextureRect" parent="." unique_id=30380726]
+texture_filter = 2
+layout_mode = 1
+offset_left = 438.0
+offset_top = 174.0
+offset_right = 722.0
+offset_bottom = 534.0
+mouse_filter = 2
+texture = ExtResource("5_nahui")
+expand_mode = 1
+
+[node name="ContornoNahui" type="ColorRect" parent="." unique_id=941905043]
+visible = false
+layout_mode = 1
+offset_left = 442.0
+offset_top = 178.0
+offset_right = 718.0
+offset_bottom = 530.0
+mouse_filter = 2
+color = Color(0.12549, 0.231373, 0.254902, 1)
+
+[node name="VistaNahui" type="TextureRect" parent="." unique_id=1331573823]
+layout_mode = 1
+offset_left = 458.0
+offset_top = 192.0
+offset_right = 702.0
+offset_bottom = 462.0
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SombraNahui" type="ColorRect" parent="." unique_id=772738540]
+layout_mode = 1
+offset_left = 508.0
+offset_top = 463.0
+offset_right = 652.0
+offset_bottom = 471.0
+mouse_filter = 2
+color = Color(0.047059, 0.090196, 0.113725, 1)
+
+[node name="NivelNahui" type="Label" parent="." unique_id=54527413]
+layout_mode = 1
+offset_left = 430.0
+offset_top = 540.0
+offset_right = 730.0
+offset_bottom = 558.0
+theme_override_colors/font_color = Color(0.45098, 0.843137, 0.776471, 1)
+theme_override_font_sizes/font_size = 14
+text = "NIVEL 1"
+horizontal_alignment = 1
+
+[node name="EstadisticasNahui" type="Label" parent="." unique_id=312579716]
+layout_mode = 1
+offset_left = 430.0
+offset_top = 560.0
+offset_right = 730.0
+offset_bottom = 628.0
+theme_override_colors/font_color = Color(0.72, 0.84, 0.8, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="ResumenEquipo" type="Label" parent="." unique_id=991198563]
+layout_mode = 1
+offset_left = 430.0
+offset_top = 634.0
+offset_right = 730.0
+offset_bottom = 662.0
+theme_override_colors/font_color = Color(0.94902, 0.87451, 0.690196, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+
+[node name="ContadorObjetos" type="Label" parent="." unique_id=936499985]
+layout_mode = 1
+offset_left = 1040.0
+offset_top = 130.0
+offset_right = 1176.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(0.658824, 0.780392, 0.721569, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 2
+
+[node name="Objeto_01" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 174.0
+offset_right = 862.0
+offset_bottom = 242.0
+
+[node name="Objeto_02" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 174.0
+offset_right = 940.0
+offset_bottom = 242.0
+
+[node name="Objeto_03" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 174.0
+offset_right = 1018.0
+offset_bottom = 242.0
+
+[node name="Objeto_04" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 174.0
+offset_right = 1096.0
+offset_bottom = 242.0
+
+[node name="Objeto_05" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 248.0
+offset_right = 862.0
+offset_bottom = 316.0
+
+[node name="Objeto_06" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 248.0
+offset_right = 940.0
+offset_bottom = 316.0
+
+[node name="Objeto_07" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 248.0
+offset_right = 1018.0
+offset_bottom = 316.0
+
+[node name="Objeto_08" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 248.0
+offset_right = 1096.0
+offset_bottom = 316.0
+
+[node name="Objeto_09" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 322.0
+offset_right = 862.0
+offset_bottom = 390.0
+
+[node name="Objeto_10" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 322.0
+offset_right = 940.0
+offset_bottom = 390.0
+
+[node name="Objeto_11" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 322.0
+offset_right = 1018.0
+offset_bottom = 390.0
+
+[node name="Objeto_12" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 322.0
+offset_right = 1096.0
+offset_bottom = 390.0
+
+[node name="Objeto_13" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 396.0
+offset_right = 862.0
+offset_bottom = 464.0
+
+[node name="Objeto_14" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 396.0
+offset_right = 940.0
+offset_bottom = 464.0
+
+[node name="Objeto_15" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 396.0
+offset_right = 1018.0
+offset_bottom = 464.0
+
+[node name="Objeto_16" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 396.0
+offset_right = 1096.0
+offset_bottom = 464.0
+
+[node name="Objeto_17" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 470.0
+offset_right = 862.0
+offset_bottom = 538.0
+
+[node name="Objeto_18" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 470.0
+offset_right = 940.0
+offset_bottom = 538.0
+
+[node name="Objeto_19" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 470.0
+offset_right = 1018.0
+offset_bottom = 538.0
+
+[node name="Objeto_20" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 470.0
+offset_right = 1096.0
+offset_bottom = 538.0
+
+[node name="Objeto_21" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 794.0
+offset_top = 544.0
+offset_right = 862.0
+offset_bottom = 612.0
+
+[node name="Objeto_22" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 872.0
+offset_top = 544.0
+offset_right = 940.0
+offset_bottom = 612.0
+
+[node name="Objeto_23" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 950.0
+offset_top = 544.0
+offset_right = 1018.0
+offset_bottom = 612.0
+
+[node name="Objeto_24" parent="." instance=ExtResource("7_casilla")]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 1028.0
+offset_top = 544.0
+offset_right = 1096.0
+offset_bottom = 612.0
+
+[node name="Equipo_01_Acciones" type="Button" parent="." unique_id=653068162]
+layout_mode = 1
+offset_left = 158.0
+offset_top = 174.0
+offset_right = 236.0
+offset_bottom = 252.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_02_Acciones" type="Button" parent="." unique_id=1074608798]
+layout_mode = 1
+offset_left = 246.0
+offset_top = 174.0
+offset_right = 324.0
+offset_bottom = 252.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_03_Acciones" type="Button" parent="." unique_id=1975610534]
+layout_mode = 1
+offset_left = 158.0
+offset_top = 265.0
+offset_right = 236.0
+offset_bottom = 343.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_04_Acciones" type="Button" parent="." unique_id=43331303]
+layout_mode = 1
+offset_left = 246.0
+offset_top = 265.0
+offset_right = 324.0
+offset_bottom = 343.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_05_Acciones" type="Button" parent="." unique_id=66137657]
+layout_mode = 1
+offset_left = 158.0
+offset_top = 356.0
+offset_right = 236.0
+offset_bottom = 434.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_06_Acciones" type="Button" parent="." unique_id=1602697972]
+layout_mode = 1
+offset_left = 246.0
+offset_top = 356.0
+offset_right = 324.0
+offset_bottom = 434.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_07_Acciones" type="Button" parent="." unique_id=453138855]
+layout_mode = 1
+offset_left = 158.0
+offset_top = 447.0
+offset_right = 236.0
+offset_bottom = 525.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Equipo_08_Acciones" type="Button" parent="." unique_id=200149555]
+layout_mode = 1
+offset_left = 246.0
+offset_top = 447.0
+offset_right = 324.0
+offset_bottom = 525.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+flat = true
+

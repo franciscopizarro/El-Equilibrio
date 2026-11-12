@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_raices_v1.png" id="1_0u33j"]
+
+[node name="Estatua_raices" type="Node2D" unique_id=881672357]
+texture_filter = 1
+
+[node name="Imagen" type="Sprite2D" parent="." unique_id=697603721]
+position = Vector2(-125, -382)
+texture = ExtResource("1_0u33j")
+centered = false

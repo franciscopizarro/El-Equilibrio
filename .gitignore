@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Salidas locales y datos de comprobaciones
+/build/
+*.log
+*.tmp
+__pycache__/

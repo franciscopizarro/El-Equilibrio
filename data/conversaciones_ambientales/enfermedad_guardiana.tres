@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "La enfermedad de la Guardiana"
+roles_iniciador = Array[String](["elder"])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["guardiana_enferma"])
+banderas_excluidas = Array[String](["fruit_choice_resolved"])
+prioridad = 0
+lineas = Array[String](["He visto sufrir a la Guardiana. No lo llamaría una prueba.", "¿Creés que alguien puede ayudarla?", "Ojalá. Ella siempre quiso cargar sola con los problemas del valle.", "A veces escuchar también es ayudar."])
+
+hechos_compartidos = Array[String](["guardiana_enferma"])

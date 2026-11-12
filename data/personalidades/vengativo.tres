@@ -1,0 +1,8 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/perfil_reacciones_npc.gd" id="1"]
+[resource]
+script = ExtResource("1")
+al_presenciar = "Defender"
+al_enterarse = "Vengarse"
+al_recibir_golpe = "Defender"
+probabilidad_venganza = 1.0

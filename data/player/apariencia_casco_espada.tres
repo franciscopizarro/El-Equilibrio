@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="PlayerEquipmentAppearance" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/player_equipment_appearance.gd" id="1_script"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/player/equipo/frames_walk_casco_espada.tres" id="2_frames"]
+
+[resource]
+resource_name = "Caminar con casco y espada"
+script = ExtResource("1_script")
+required_equipment = {"arma": "espada_nahui", "casco": "casco_cuero"}
+sprite_frames = ExtResource("2_frames")
+visual_offset = Vector2(0, -14)

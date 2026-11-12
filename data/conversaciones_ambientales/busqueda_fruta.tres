@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "La petición de la Guardiana"
+roles_iniciador = Array[String]([])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["guardian_request"])
+banderas_excluidas = Array[String](["fruit_taken"])
+prioridad = 1
+lineas = Array[String](["Dicen que Nahui busca la fruta para ayudar a la Guardiana.", "El jefe sigue protegiendo la cripta. No será fácil.", "Espero que puedan entenderse.", "Sí. Nadie necesita más problemas en el valle."])
+
+hechos_compartidos = Array[String](["guardian_request"])

@@ -1,0 +1,47 @@
+[
+  {
+    "asset_id": "500e2eda-4c76-4dd8-9f10-93b8be74844c",
+    "sha12": "0dd476fd10a6",
+    "label": "Templo - piedra tallada con musgo - templo_piedra_v1.png"
+  },
+  {
+    "asset_id": "6273d95f-2d85-4cba-b9ba-b96dcbe25a41",
+    "sha12": "8aa20a580f1b",
+    "label": "Templo ornamentado 64 - original - templo_ornamentado_64_v1.png"
+  },
+  {
+    "asset_id": "c3081c7c-2d5f-4353-bfc9-8e1695399867",
+    "sha12": "38e8a559a183",
+    "label": "Templo ornamentado 64 - lamina original de nueve decoraciones - decoraciones_templo_64_v1.png"
+  },
+  {
+    "asset_id": "fab8ea6f-d464-4d3e-91ef-44e3aa7c6a1c",
+    "sha12": "e57a62de7e76",
+    "label": "Templo con enredaderas 64 - original - templo_enredaderas_64_v1.png"
+  },
+  {
+    "asset_id": "f3e59247-38cd-4df2-aec1-8061fd4a9e94",
+    "sha12": "b418f724345e",
+    "label": "Selva lateral 64 - selva_64_v1.png"
+  },
+  {
+    "asset_id": "cb72b5c7-a7d4-4dcd-a332-4031ebd7e8ad",
+    "sha12": "fc1e820ee4ea",
+    "label": "Guardianes de piedra - original pixel SpriteCook - estatuas_guardianes_original_v1.png"
+  },
+  {
+    "asset_id": "f6cf1ba7-58c1-45db-8d90-6e8cb9ca4691",
+    "sha12": "1b3dad295261",
+    "label": "Pociones verdes - fuente original para estados uniformes - pociones_fuente_v1.png"
+  },
+  {
+    "asset_id": "7b76a998-382e-45f9-964d-5f7b05b94c16",
+    "sha12": "11e080e5f8cf",
+    "label": "Pocion estrella - fuente de estados verdes uniformes - pocion_estrella_fuente_v1.png"
+  },
+  {
+    "asset_id": "d454b0d9-eb98-4f4d-96bd-3abd335564fc",
+    "sha12": "1b4f88698aa3",
+    "label": "Valle - autotile lateral de piedra musgosa y hierba - valle_autotile_64.png"
+  }
+]

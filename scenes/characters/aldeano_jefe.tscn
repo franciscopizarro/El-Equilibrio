@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" uid="uid://djstudjvc28bo" path="res://scenes/characters/npc_1.tscn" id="1_npc_1"]
+[ext_resource type="Resource" path="res://data/npcs/chief.tres" id="2_chief_profile"]
+
+[node name="AldeanoJefe" instance=ExtResource("1_npc_1")]
+id_personaje = "chief"
+perfil_personaje = ExtResource("2_chief_profile")

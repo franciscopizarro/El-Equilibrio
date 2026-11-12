@@ -1,0 +1,13 @@
+{
+  "generator": "SpriteCook",
+  "model": "pixel-engine-image-v1",
+  "prompt": "One fantasy potion bottle with a broad symmetrical FIVE-POINTED STAR shaped glass body, upright front view, short neck and small tan cork at the top point. Entire star chamber completely filled with opaque flat green #35C957. Exactly one liquid color: no gradients, shading, bubbles, glow or highlights inside the green. Neutral gray glass rim, charcoal outline, reflections confined to the outer glass border. Clear classic five-point star silhouette with deep concave notches, not a round bottle with a star label. Crisp readable pixel art, centered complete sprite, transparent background, no text or shadows.",
+  "final_liquid_color": "#35C957",
+  "states": [
+    100,
+    75,
+    50,
+    25,
+    0
+  ]
+}

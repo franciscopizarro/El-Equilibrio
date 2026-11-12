@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="FichaObjeto" format=3 uid="uid://cr1fm0iwiud8w"]
+
+[ext_resource type="Script" uid="uid://datlcjr5rus5x" path="res://scripts/item_definition.gd" id="1_item_definition"]
+[ext_resource type="Texture2D" uid="uid://d22hcthnr66dg" path="res://assets/items/gold-coin-spin-sprite-sheet.png" id="2_coin_atlas"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_coin_icon"]
+atlas = ExtResource("2_coin_atlas")
+region = Rect2(0, 0, 200, 267)
+
+[resource]
+script = ExtResource("1_item_definition")
+id = &"moneda_oro_15"
+nombre_objeto = "Moneda de oro (15)"
+descripcion = "Moneda de oro con valor de 15."
+categoria = "moneda"
+apilable = true
+valor = 15
+icono = SubResource("AtlasTexture_coin_icon")

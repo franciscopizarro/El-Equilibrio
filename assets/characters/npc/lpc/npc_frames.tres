@@ -1,0 +1,187 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dgjl2cvcfqlqb"]
+
+[ext_resource type="Texture2D" uid="uid://dsdcfasis75v8" path="res://assets/characters/npc/lpc/npc_spritesheet.png" id="1_sheet"]
+
+[sub_resource type="AtlasTexture" id="npc_attack_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_attack_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(64, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_attack_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(128, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_attack_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(192, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_attack_4"]
+atlas = ExtResource("1_sheet")
+region = Rect2(256, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_attack_5"]
+atlas = ExtResource("1_sheet")
+region = Rect2(320, 832, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(64, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(128, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(192, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_4"]
+atlas = ExtResource("1_sheet")
+region = Rect2(256, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_hurt_5"]
+atlas = ExtResource("1_sheet")
+region = Rect2(320, 1344, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_idle_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 1472, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_idle_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(64, 1472, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_0"]
+atlas = ExtResource("1_sheet")
+region = Rect2(0, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_1"]
+atlas = ExtResource("1_sheet")
+region = Rect2(64, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_2"]
+atlas = ExtResource("1_sheet")
+region = Rect2(128, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_3"]
+atlas = ExtResource("1_sheet")
+region = Rect2(192, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_4"]
+atlas = ExtResource("1_sheet")
+region = Rect2(256, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_5"]
+atlas = ExtResource("1_sheet")
+region = Rect2(320, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_6"]
+atlas = ExtResource("1_sheet")
+region = Rect2(384, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_7"]
+atlas = ExtResource("1_sheet")
+region = Rect2(448, 576, 64, 64)
+
+[sub_resource type="AtlasTexture" id="npc_walk_8"]
+atlas = ExtResource("1_sheet")
+region = Rect2(512, 576, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("npc_attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_attack_5")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("npc_hurt_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_hurt_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_hurt_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_hurt_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_hurt_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_hurt_5")
+}],
+"loop": 0,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("npc_idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_idle_1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("npc_walk_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("npc_walk_8")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 9.0
+}]

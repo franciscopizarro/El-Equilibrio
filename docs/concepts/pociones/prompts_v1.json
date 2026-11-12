@@ -1,0 +1,13 @@
+{
+  "generator": "SpriteCook",
+  "model": "gemini-nano-banana-2.1",
+  "prompt": "A production-ready sprite sheet of FIVE states of ONE identical fantasy health potion bottle, in ONE horizontal row ordered left to right: completely full, 75 percent full, 50 percent full, 25 percent full, completely empty. Repeat precisely the same bottle silhouette, dimensions, stopper, neck and glass outline for all five frames, aligned on the same baseline with equal spacing. Broad round-bodied short potion flask with a short neck, a simple tan cork, charcoal outlines and neutral light-gray glass; no labels or decorations. Each flask about 90 pixels wide and 120 pixels tall. The ONLY green is the liquid: use a perfectly flat opaque uniform GREEN #35C957, a single solid color, no gradients, shading, transparency, glow, bubbles, meniscus highlights or reflections on the liquid. Neutral glass reflections may only appear on the outer rim and must never overlap the green liquid. Flat horizontal fill surfaces. The empty interior is a consistent flat dark desaturated gray, not green. Clean readable detailed pixel art for a side-view fantasy game's inventory. Transparent background, no ground, no text, no numbers, no grid lines, no cast shadows. Large empty separation between bottles, no touching, full cork and base visible for each bottle.",
+  "final_liquid_color": "#35C957",
+  "states": [
+    100,
+    75,
+    50,
+    25,
+    0
+  ]
+}

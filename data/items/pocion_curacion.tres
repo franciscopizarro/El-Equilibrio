@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FichaPocionCuracion" format=3 uid="uid://cfwlxahn7ymno"]
+
+[ext_resource type="Script" uid="uid://dmb8bfqaxikph" path="res://scripts/ficha_pocion_curacion.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/curacion_100.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/curacion_075.tres" id="3"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/curacion_050.tres" id="4"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/curacion_025.tres" id="5"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/curacion_000.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+texturas_cargas = Array[Texture2D]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")])
+id = &"pocion_curacion"
+nombre_objeto = "Poción de curación"
+descripcion = "Cuatro usos por frasco. Cada uso recupera un 5 % de la vida máxima por segundo durante 6 segundos."
+categoria = "consumible"
+apilable = true
+se_puede_usar = true
+precio = 15
+precio_compra_jugador = 15
+precio_venta_jugador = 0
+icono = ExtResource("2")

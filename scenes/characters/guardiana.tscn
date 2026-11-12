@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://cqfxgfn6go67r"]
+
+[ext_resource type="Script" path="res://scripts/guardian.gd" id="1_guardian_script"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/guardian.tres" id="2_visual_profile"]
+[ext_resource type="Script" uid="uid://cnw4uyub1jqpv" path="res://scripts/actor_visual.gd" id="3_actor_visual_script"]
+[ext_resource type="SpriteFrames" path="res://assets/characters/guardian/lpc/guardian_frames.tres" id="4_sprite_frames"]
+[ext_resource type="Script" uid="uid://cd3hm7oo3jxew" path="res://scripts/visibility_culled_animated_sprite.gd" id="5_culled_sprite_script"]
+[ext_resource type="Script" path="res://scripts/guardian_fruit_mission.gd" id="6_fruit_mission_script"]
+[ext_resource type="Resource" path="res://data/items/fruta_espiritual.tres" id="7_fruit_definition"]
+[ext_resource type="Resource" path="res://data/dialogues/guardian.tres" id="8_guardian_dialogue"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/diario_npc.tscn" id="9_diario"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_body"]
+radius = 18.0
+height = 80.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_interaction"]
+radius = 72.42237
+
+[node name="GuardianaEnferma" type="CharacterBody2D" unique_id=811513973]
+z_index = 2
+collision_layer = 0
+script = ExtResource("1_guardian_script")
+nivel_personaje = 1
+vida_maxima = 100.0
+aliento_maximo = 100.0
+mana_maximo = 100.0
+regeneracion_mana = 0.0
+velocidad_movimiento = 0.0
+danio_ataque = 0.0
+perfil_visual = ExtResource("2_visual_profile")
+
+[node name="Presentacion" type="Node2D" parent="." unique_id=980266906]
+rotation = -0.002325044
+script = ExtResource("3_actor_visual_script")
+sprite_frames = ExtResource("4_sprite_frames")
+sprite_offset = Vector2(-48, -93)
+sprite_scale = Vector2(1.5, 1.5)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Presentacion" unique_id=953753868]
+texture_filter = 1
+position = Vector2(-48, -93)
+scale = Vector2(1.5, 1.5)
+sprite_frames = ExtResource("4_sprite_frames")
+animation = &"hurt"
+centered = false
+script = ExtResource("5_culled_sprite_script")
+
+[node name="ColisionCuerpo" type="CollisionShape2D" parent="." unique_id=212556538]
+position = Vector2(0, -40)
+shape = SubResource("CapsuleShape2D_body")
+
+[node name="ZonaDeInteraccion" type="Area2D" parent="." unique_id=1590314482]
+collision_layer = 0
+collision_mask = 2
+
+[node name="ColisionInteraccion" type="CollisionShape2D" parent="ZonaDeInteraccion" unique_id=642847738]
+rotation = -0.33360147
+shape = SubResource("CircleShape2D_interaction")
+
+[node name="MisionFruta" type="Node" parent="."]
+script = ExtResource("6_fruit_mission_script")
+ficha_objeto = ExtResource("7_fruit_definition")
+perfil_dialogo = ExtResource("8_guardian_dialogue")
+
+[node name="Diario" parent="." instance=ExtResource("9_diario")]
+id_propietario = "guardian"
+recuerdos_iniciales = Array[String](["guardiana_enferma", "rumor_fruta"])

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/componente_curacion.gd" id="1"]
+[ext_resource type="Resource" path="res://data/items/pocion_curacion.tres" id="2"]
+
+[node name="Curacion" type="Node"]
+process_mode = 1
+script = ExtResource("1")
+ficha_curacion = ExtResource("2")
+accion_curar = &"curar"

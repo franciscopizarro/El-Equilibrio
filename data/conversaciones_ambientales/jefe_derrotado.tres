@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "Después de la caída del jefe"
+roles_iniciador = Array[String]([])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["chief_defeated"])
+banderas_excluidas = Array[String](["fruit_taken"])
+prioridad = 2
+lineas = Array[String](["El jefe ha caído. Nunca pensé ver esto.", "La cripta ya no está protegida como antes.", "No sé qué pasará ahora con la fruta.", "Ojalá nadie confunda poder con una respuesta."])
+
+hechos_compartidos = Array[String](["chief_defeated"])

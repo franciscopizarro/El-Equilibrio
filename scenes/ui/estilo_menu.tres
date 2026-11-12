@@ -1,0 +1,43 @@
+[gd_resource type="Theme" format=3 uid="uid://ciiyck4b7vvg6"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/casilla_mochila_recortado.tres" id="1"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/casilla_equipo_recortado.tres" id="2"]
+
+[sub_resource type="StyleBoxEmpty" id="Desactivado"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxTexture" id="Resaltado"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+texture = ExtResource("1")
+modulate_color = Color(1.22, 1.18, 1.05, 1)
+
+[sub_resource type="StyleBoxTexture" id="Boton"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+texture = ExtResource("1")
+
+[sub_resource type="StyleBoxTexture" id="Panel"]
+content_margin_left = 40.0
+content_margin_top = 40.0
+content_margin_right = 40.0
+content_margin_bottom = 40.0
+texture = ExtResource("2")
+
+[resource]
+Button/colors/font_color = Color(0.93, 0.89, 0.77, 1)
+Button/font_sizes/font_size = 16
+Button/styles/disabled = SubResource("Desactivado")
+Button/styles/focus = SubResource("Resaltado")
+Button/styles/hover = SubResource("Resaltado")
+Button/styles/normal = SubResource("Boton")
+Button/styles/pressed = SubResource("Resaltado")
+PanelContainer/styles/panel = SubResource("Panel")
+VBoxContainer/constants/separation = 8

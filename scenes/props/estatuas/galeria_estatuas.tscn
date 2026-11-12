@@ -1,0 +1,151 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_jaguar_v1.png" id="1_colye"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_serpiente_v1.png" id="2_7j885"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_aguila_v1.png" id="3_5q2em"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_guardian_alado_v1.png" id="4_gdow6"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_agua_v1.png" id="5_fvu1j"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_raices_v1.png" id="6_ninsl"]
+[ext_resource type="Texture2D" path="res://assets/environment/estatuas/estatua_sol_v1.png" id="7_kqi5d"]
+
+[node name="GaleriaEstatuasGuardianes" type="Node2D" unique_id=279685100]
+texture_filter = 1
+
+[node name="@Polygon2D@2" type="Polygon2D" parent="." unique_id=1468158598]
+color = Color(0.0627451, 0.10980392, 0.14117648, 1)
+polygon = PackedVector2Array(0, 0, 1920, 0, 1920, 800, 0, 800)
+
+[node name="@Label@3" type="Label" parent="." unique_id=1737513418]
+offset_left = 32.0
+offset_top = 24.0
+offset_right = 32.0
+offset_bottom = 24.0
+theme_override_font_sizes/font_size = 34
+text = "ESTATUAS · GUARDIANES DEL TEMPLO"
+
+[node name="@Label@4" type="Label" parent="." unique_id=1337990227]
+offset_left = 32.0
+offset_top = 75.0
+offset_right = 32.0
+offset_bottom = 75.0
+theme_override_font_sizes/font_size = 23
+text = "7 piezas separadas · piedra tallada, jade y vegetación"
+
+[node name="Estatua_jaguar" type="Node2D" parent="." unique_id=2075540705]
+texture_filter = 1
+position = Vector2(145, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_jaguar" unique_id=1418833625]
+position = Vector2(-112.5, -380)
+texture = ExtResource("1_colye")
+centered = false
+
+[node name="@Label@5" type="Label" parent="." unique_id=1405806755]
+offset_left = 45.0
+offset_top = 680.0
+offset_right = 45.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Jaguar"
+
+[node name="Estatua_serpiente" type="Node2D" parent="." unique_id=550249211]
+texture_filter = 1
+position = Vector2(415, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_serpiente" unique_id=1762336485]
+position = Vector2(-127.5, -380)
+texture = ExtResource("2_7j885")
+centered = false
+
+[node name="@Label@6" type="Label" parent="." unique_id=1895283880]
+offset_left = 315.0
+offset_top = 680.0
+offset_right = 315.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Serpiente emplumada"
+
+[node name="Estatua_aguila" type="Node2D" parent="." unique_id=375243043]
+texture_filter = 1
+position = Vector2(685, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_aguila" unique_id=619683388]
+position = Vector2(-127.5, -382)
+texture = ExtResource("3_5q2em")
+centered = false
+
+[node name="@Label@7" type="Label" parent="." unique_id=1088355247]
+offset_left = 585.0
+offset_top = 680.0
+offset_right = 585.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Águila"
+
+[node name="Estatua_guardian_alado" type="Node2D" parent="." unique_id=181853927]
+texture_filter = 1
+position = Vector2(955, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_guardian_alado" unique_id=818002789]
+position = Vector2(-130, -382)
+texture = ExtResource("4_gdow6")
+centered = false
+
+[node name="@Label@8" type="Label" parent="." unique_id=479885045]
+offset_left = 855.0
+offset_top = 680.0
+offset_right = 855.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Guardián alado"
+
+[node name="Estatua_agua" type="Node2D" parent="." unique_id=1194871487]
+texture_filter = 1
+position = Vector2(1225, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_agua" unique_id=664332873]
+position = Vector2(-117.5, -382)
+texture = ExtResource("5_fvu1j")
+centered = false
+
+[node name="@Label@9" type="Label" parent="." unique_id=656389234]
+offset_left = 1125.0
+offset_top = 680.0
+offset_right = 1125.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Agua"
+
+[node name="Estatua_raices" type="Node2D" parent="." unique_id=881672357]
+texture_filter = 1
+position = Vector2(1495, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_raices" unique_id=697603721]
+position = Vector2(-125, -382)
+texture = ExtResource("6_ninsl")
+centered = false
+
+[node name="@Label@10" type="Label" parent="." unique_id=540392451]
+offset_left = 1395.0
+offset_top = 680.0
+offset_right = 1395.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Raíces"
+
+[node name="Estatua_sol" type="Node2D" parent="." unique_id=1210898543]
+texture_filter = 1
+position = Vector2(1765, 640)
+
+[node name="Imagen" type="Sprite2D" parent="Estatua_sol" unique_id=705141401]
+position = Vector2(-110, -385)
+texture = ExtResource("7_kqi5d")
+centered = false
+
+[node name="@Label@11" type="Label" parent="." unique_id=98048819]
+offset_left = 1665.0
+offset_top = 680.0
+offset_right = 1665.0
+offset_bottom = 680.0
+theme_override_font_sizes/font_size = 23
+text = "Sol"

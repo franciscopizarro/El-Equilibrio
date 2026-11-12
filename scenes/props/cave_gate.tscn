@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/cave_gate.gd" id="1_gate"]
+
+[sub_resource type="RectangleShape2D" id="GateShape"]
+size = Vector2(164.4, 24)
+
+[node name="ParedRompibleDeLaCueva" type="StaticBody2D"]
+position = Vector2(2767.1, 554.7)
+rotation = -0.68
+script = ExtResource("1_gate")
+
+[node name="Colision" type="CollisionShape2D" parent="."]
+shape = SubResource("GateShape")
+
+[node name="Piedras" type="Node2D" parent="."]
+
+[node name="BloquePrincipal" type="Polygon2D" parent="Piedras"]
+polygon = PackedVector2Array(-82.2, -13, -29.6, -19, 0, -12, 32.9, -18, 82.2, -10, 70.3, 12, 0, 18, -59.2, 12)
+color = Color(0.376, 0.439, 0.357, 1)
+
+[node name="PiedraClara" type="Polygon2D" parent="Piedras"]
+polygon = PackedVector2Array(-43, -8, -24, -15, -8, -5, -16, 7, -44, 9)
+color = Color(0.522, 0.565, 0.42, 1)
+
+[node name="PiedraOscura" type="Polygon2D" parent="Piedras"]
+polygon = PackedVector2Array(4, -5, 24, -14, 43, -7, 36, 10, 9, 12)
+color = Color(0.275, 0.349, 0.302, 1)

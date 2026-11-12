@@ -1,0 +1,120 @@
+[gd_scene format=3 uid="uid://dmo8ev1cumdaf"]
+
+[ext_resource type="PackedScene" uid="uid://djstudjvc28bo" path="res://scenes/characters/npc_1.tscn" id="1_npc_base"]
+[ext_resource type="Resource" uid="uid://cyafkexonntrj" path="res://data/npcs/comerciante.tres" id="2_npc_profile"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/aspecto_comerciante.tres" id="3_visual_profile"]
+[ext_resource type="SpriteFrames" uid="uid://0h3qgxlssm5c" path="res://assets/characters/player/spritecook/player_frames.tres" id="4_player_frames"]
+[ext_resource type="Texture2D" uid="uid://ci2yoe2qgdr4f" path="res://assets/characters/comerciante/idle.png" id="5_2pjgy"]
+[ext_resource type="Script" uid="uid://bbspep1famnf4" path="res://scripts/merchant_inventory_component.gd" id="5_merchant_inventory"]
+[ext_resource type="Resource" path="res://data/merchant_stock/inventario_comerciante.tres" id="6_merchant_stock"]
+[ext_resource type="Texture2D" uid="uid://bqvo1psi3yxii" path="res://assets/characters/comerciante/walk.png" id="6_tn0ms"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_17xhb"]
+atlas = ExtResource("5_2pjgy")
+region = Rect2(0, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q50l3"]
+atlas = ExtResource("5_2pjgy")
+region = Rect2(432, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jp044"]
+atlas = ExtResource("5_2pjgy")
+region = Rect2(504, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81f7j"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(0, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1uxcb"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(72, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adqpe"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(144, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uojgo"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(216, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i7jq5"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(288, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7f5d8"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(360, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8fif4"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(432, 0, 72, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_61sjx"]
+atlas = ExtResource("6_tn0ms")
+region = Rect2(504, 0, 72, 72)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ohgch"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_17xhb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q50l3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jp044")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81f7j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1uxcb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_adqpe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uojgo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i7jq5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7f5d8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8fif4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_61sjx")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[node name="Comerciante" unique_id=816481984 instance=ExtResource("1_npc_base")]
+id_personaje = "merchant"
+perfil_personaje = ExtResource("2_npc_profile")
+perfil_visual = ExtResource("3_visual_profile")
+
+[node name="Presentacion" parent="." index="1" unique_id=997905787]
+sprite_frames = ExtResource("4_player_frames")
+sprite_offset = Vector2(-45, -86)
+sprite_scale = Vector2(1.25, 1.25)
+
+[node name="AnimatedSprite2D" parent="Presentacion" index="0" unique_id=343050007]
+position = Vector2(-37, -75.00001)
+scale = Vector2(1.0833334, 1.037113)
+sprite_frames = SubResource("SpriteFrames_ohgch")
+animation = &"walk"
+
+[node name="InventarioMercader" type="Node" parent="." index="3" unique_id=649582438]
+script = ExtResource("5_merchant_inventory")
+perfil_stock = ExtResource("6_merchant_stock")

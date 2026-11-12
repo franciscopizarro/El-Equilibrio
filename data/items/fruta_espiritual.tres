@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="FichaObjeto" format=3 uid="uid://diosrn28a74s0"]
+
+[ext_resource type="Texture2D" uid="uid://cqutcamlpxys0" path="res://assets/items/FrutaSagrada/fruta sagrada.png" id="1_csukq"]
+[ext_resource type="Script" uid="uid://datlcjr5rus5x" path="res://scripts/item_definition.gd" id="1_item_definition"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1uord"]
+atlas = ExtResource("1_csukq")
+region = Rect2(131, 70.5, 61, 60)
+
+[resource]
+script = ExtResource("1_item_definition")
+id = &"Fruta_espiritual"
+nombre_objeto = "Fruta Sagrada"
+descripcion = "Un Fruto Sagrado de una era antigua."
+categoria = "misión"
+apilable = true
+tamano_maximo_pila = 25
+se_puede_usar = true
+icono = SubResource("AtlasTexture_1uord")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "Otra esperanza"
+roles_iniciador = Array[String]([])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["fruit_refused"])
+banderas_excluidas = Array[String]([])
+prioridad = 3
+lineas = Array[String](["La Guardiana no comió la fruta.", "Entonces habrá que buscar otra manera de ayudarla.", "Al menos todavía podemos intentarlo.", "Cuidemos del valle mientras tanto."])
+
+hechos_compartidos = Array[String](["fruit_refused", "fruit_choice_resolved"])

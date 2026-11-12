@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PerfilStockComerciante" load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/merchant_stock_profile.gd" id="1_profile_script"]
+[ext_resource type="Script" path="res://scripts/merchant_stock_entry.gd" id="2_entry_script"]
+[ext_resource type="Resource" path="res://data/merchant_stock/casco_cuero_inicial.tres" id="3_helmet_stock"]
+
+[ext_resource type="Resource" path="res://data/merchant_stock/pocion_curacion_inicial.tres" id="4_pociones"]
+
+[ext_resource type="Resource" path="res://data/merchant_stock/pocion_mana_inicial.tres" id="5_mana"]
+
+[resource]
+script = ExtResource("1_profile_script")
+id_comerciante = &"merchant"
+oro_inicial = 100
+multiplicador_precio_recompra = 0.5
+mercaderia_inicial = Array[ExtResource("2_entry_script")]([ExtResource("3_helmet_stock"), ExtResource("4_pociones"), ExtResource("5_mana")])
+revision_catalogo = 3

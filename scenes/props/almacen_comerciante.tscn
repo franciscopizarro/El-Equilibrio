@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/environment/almacen_mesoamericano_1.png" id="1"]
+
+[node name="AlmacenComerciante" type="Node2D"]
+z_index = -6
+
+[node name="Fachada" type="Sprite2D" parent="."]
+texture_filter = 2
+position = Vector2(-318, -350.8)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1")
+centered = false

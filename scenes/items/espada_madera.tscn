@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://2xpwfxhaoggm"]
+
+[ext_resource type="Script" uid="uid://bknwvrhun8f85" path="res://scripts/world_item.gd" id="1_cj7ua"]
+[ext_resource type="Resource" uid="uid://gb77mpj2dn0w" path="res://data/items/espada_nahui.tres" id="2_cj7ua"]
+[ext_resource type="Texture2D" uid="uid://bfhw6tdg0inmc" path="res://assets/items/cascos/CascoEspada.png" id="3_ayvt8"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pickup"]
+radius = 49.43
+
+[node name="espadaMadera" type="Node2D" unique_id=772566405]
+script = ExtResource("1_cj7ua")
+ficha_objeto = ExtResource("2_cj7ua")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1671985066]
+position = Vector2(1, -10.000002)
+rotation = -3.2323499
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_ayvt8")
+region_enabled = true
+region_rect = Rect2(108, 41.5, 111, 134)
+
+[node name="ZonaRecogida" type="Area2D" parent="." unique_id=1209571674]
+collision_layer = 0
+collision_mask = 2
+
+[node name="Forma" type="CollisionShape2D" parent="ZonaRecogida" unique_id=694839972]
+position = Vector2(1, -6)
+shape = SubResource("CircleShape2D_pickup")

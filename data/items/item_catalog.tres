@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CatalogoObjetos" format=3 uid="uid://cj2bag584j10v"]
+
+[ext_resource type="Script" uid="uid://bcdrn1ob8yi8n" path="res://scripts/item_catalog.gd" id="1_item_catalog"]
+[ext_resource type="Resource" uid="uid://diosrn28a74s0" path="res://data/items/fruta_espiritual.tres" id="2_fruit"]
+[ext_resource type="Resource" uid="uid://ddl2ut6yd10lk" path="res://data/items/moneda_oro_5.tres" id="3_coin_5"]
+[ext_resource type="Resource" uid="uid://cpxvw8mxp1wpg" path="res://data/items/moneda_oro_10.tres" id="4_coin_10"]
+[ext_resource type="Resource" uid="uid://cr1fm0iwiud8w" path="res://data/items/moneda_oro_15.tres" id="5_coin_15"]
+[ext_resource type="Resource" uid="uid://rwdhf1syua1p" path="res://data/items/casco_cuero.tres" id="6_leather_helmet"]
+[ext_resource type="Script" uid="uid://datlcjr5rus5x" path="res://scripts/item_definition.gd" id="7_item_definition"]
+[ext_resource type="Resource" uid="uid://gb77mpj2dn0w" path="res://data/items/espada_nahui.tres" id="8_sword"]
+[ext_resource type="Resource" path="res://data/items/pocion_curacion.tres" id="9_curacion"]
+
+[ext_resource type="Resource" path="res://data/items/pocion_mana.tres" id="10_mana"]
+
+[resource]
+script = ExtResource("1_item_catalog")
+items = Array[ExtResource("7_item_definition")]([ExtResource("2_fruit"), ExtResource("3_coin_5"), ExtResource("4_coin_10"), ExtResource("5_coin_15"), ExtResource("6_leather_helmet"), ExtResource("8_sword"), ExtResource("9_curacion"), ExtResource("10_mana")])

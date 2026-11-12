@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "Precaución en el camino"
+banderas_necesarias = Array[String](["agresion_nahui"])
+prioridad = 2
+hechos_compartidos = Array[String](["agresion_nahui"])
+lineas = Array[String](["Se habla de una agresión de Nahui contra un habitante del valle.", "Voy a tener cuidado. No quiero verme envuelto en otra pelea.", "Será mejor mantener distancia si vuelve por aquí.", "Gracias por avisarme."])

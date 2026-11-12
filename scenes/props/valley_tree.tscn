@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://badbj1bd2i6qf"]
+
+[ext_resource type="Script" uid="uid://d3qannkgk8j1n" path="res://scripts/world_tree.gd" id="1_tree"]
+[ext_resource type="Script" uid="uid://cd3hm7oo3jxew" path="res://scripts/visibility_culled_animated_sprite.gd" id="2_culling"]
+[ext_resource type="Texture2D" uid="uid://m8ibvg00pxnf" path="res://assets/environment/trees/temporary/arbol1.png" id="2_rd2jw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rd2jw"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(0, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hsx63"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(246, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u2v5b"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(492, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q71v5"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(738, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ubeka"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(984, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ocu2g"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(1230, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ljhkg"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(1476, 0, 246, 246)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yspdc"]
+atlas = ExtResource("2_rd2jw")
+region = Rect2(1722, 0, 246, 246)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g77dc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rd2jw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hsx63")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u2v5b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q71v5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ubeka")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ocu2g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ljhkg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yspdc")
+}],
+"loop": 1,
+"name": &"brisa",
+"speed": 8.0
+}]
+
+[node name="ArbolValle" type="Node2D" unique_id=162927828]
+script = ExtResource("1_tree")
+
+[node name="Natural" type="AnimatedSprite2D" parent="." unique_id=277544045]
+z_index = -6
+texture_filter = 1
+position = Vector2(0, -105)
+scale = Vector2(0.85365856, 0.85365856)
+sprite_frames = SubResource("SpriteFrames_g77dc")
+animation = &"brisa"
+script = ExtResource("2_culling")

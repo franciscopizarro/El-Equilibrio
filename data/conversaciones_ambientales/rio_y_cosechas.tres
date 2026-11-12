@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "El río y las cosechas"
+roles_iniciador = Array[String](["farmer"])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["rio_irregular"])
+banderas_excluidas = Array[String](["fruit_taken"])
+prioridad = 0
+lineas = Array[String](["El río sigue lleno, pero algunos surcos se están secando.", "También lo noté. ¿Alguien fue a ver qué pasa aguas arriba?", "Todavía no. No quiero perder la cosecha por esperar.", "Si averiguo algo, te aviso."])
+
+hechos_compartidos = Array[String](["rio_irregular"])

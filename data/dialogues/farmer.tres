@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/npc_dialogue_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id_personaje = "farmer"
+clave_nombre = "NPC_FARMER_NAME"
+lineas_iniciales = Array[String]( ["NPC_FARMER_INITIAL_1", "NPC_FARMER_INITIAL_2"] )
+lineas_continuacion = Array[String]( ["NPC_FARMER_CONTINUATION_1", "NPC_FARMER_CONTINUATION_2"] )
+lineas_repeticion = Array[String]( ["NPC_FARMER_REPEAT_1"] )
+bandera_condicion = "fruit_taken"
+lineas_condicion = Array[String]( ["NPC_FARMER_CONDITION_1", "NPC_FARMER_CONDITION_2"] )

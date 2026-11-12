@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "El sello de la cripta"
+roles_iniciador = Array[String](["smith"])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["sello_cripta"])
+banderas_excluidas = Array[String](["chief_defeated"])
+prioridad = 0
+lineas = Array[String](["El jefe me pidió reforzar el sello de la cripta.", "¿Te dijo qué intenta proteger?", "No. Y una puerta más fuerte no responde esa pregunta.", "Será mejor escucharlo antes de sacar conclusiones."])
+
+hechos_compartidos = Array[String](["sello_cripta"])

@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/diario_npc.gd" id="1"]
+[ext_resource type="Resource" path="res://data/memoria/diario_valle.tres" id="2"]
+[node name="Diario" type="Node"]
+script = ExtResource("1")
+perfil = ExtResource("2")
+recuerdos_iniciales = Array[String](["rumor_fruta"])

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FichaObjeto" format=3 uid="uid://rwdhf1syua1p"]
+
+[ext_resource type="Script" uid="uid://datlcjr5rus5x" path="res://scripts/item_definition.gd" id="1_item_definition"]
+[ext_resource type="Texture2D" uid="uid://bfhw6tdg0inmc" path="res://assets/items/cascos/CascoEspada.png" id="1_mrno0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_eqkdq"]
+atlas = ExtResource("1_mrno0")
+region = Rect2(0, 52.5, 98, 110)
+
+[resource]
+script = ExtResource("1_item_definition")
+id = &"casco_cuero"
+nombre_objeto = "Casco de cuero"
+descripcion = "Protección ligera para la cabeza."
+categoria = "equipamiento"
+tamano_maximo_pila = 1
+precio = 35
+ranura_equipo = "casco"
+bonificacion_armadura = 5.0
+icono = SubResource("AtlasTexture_eqkdq")

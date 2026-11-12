@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/actor_visual_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+source_status = "temporal"
+source_credit = "LPC Sprite Generator; reemplazo planificado"
+world_offset = Vector2(-48, -81)
+world_scale = Vector2(1.5, 1.5)
+top_down_offset = Vector2(-32, -32)
+top_down_scale = Vector2(1, 1)
+

@@ -1,0 +1,393 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/water_temple.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jr6sx"]
+size = Vector2(1040, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ipwt0"]
+size = Vector2(680, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o24yr"]
+size = Vector2(40, 800)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_brnhi"]
+size = Vector2(40, 800)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c7m4a"]
+size = Vector2(300, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_udmrg"]
+size = Vector2(35, 200)
+
+[node name="TemploZona" type="Node2D" unique_id=1871897693]
+script = ExtResource("1")
+zone_id = "jardin"
+zone_title = "El Jardín de las Raíces"
+
+[node name="PuntoEntradaJugador" type="Marker2D" parent="." unique_id=1178636889]
+position = Vector2(140, 620)
+
+[node name="ConfiguracionCamara" type="Camera2D" parent="." unique_id=57465407]
+enabled = false
+zoom = Vector2(1.5, 1.5)
+limit_left = 0
+limit_top = 180
+limit_right = 2000
+limit_bottom = 800
+
+[node name="FondoTemplo" type="Polygon2D" parent="." unique_id=180804631]
+z_index = -10
+color = Color(0.0627451, 0.11372549, 0.16078432, 1)
+polygon = PackedVector2Array(0, -100, 2000, -100, 2000, 900, 0, 900)
+
+[node name="@Polygon2D@104" type="Polygon2D" parent="." unique_id=915284564]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(80, 200, 140, 200, 140, 720, 80, 720)
+
+[node name="Texto_469694356" type="Label" parent="." unique_id=1780353506]
+offset_left = 95.0
+offset_top = 280.0
+offset_right = 95.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@105" type="Polygon2D" parent="." unique_id=931276599]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(260, 200, 320, 200, 320, 720, 260, 720)
+
+[node name="Texto_3718352740" type="Label" parent="." unique_id=1081724854]
+offset_left = 275.0
+offset_top = 280.0
+offset_right = 275.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@106" type="Polygon2D" parent="." unique_id=2090110728]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(440, 200, 500, 200, 500, 720, 440, 720)
+
+[node name="Texto_444131236" type="Label" parent="." unique_id=1626361560]
+offset_left = 455.0
+offset_top = 280.0
+offset_right = 455.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@107" type="Polygon2D" parent="." unique_id=1857089629]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(620, 200, 680, 200, 680, 720, 620, 720)
+
+[node name="Texto_1464877028" type="Label" parent="." unique_id=1321708093]
+offset_left = 635.0
+offset_top = 280.0
+offset_right = 635.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@108" type="Polygon2D" parent="." unique_id=1451119921]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(800, 200, 860, 200, 860, 720, 800, 720)
+
+[node name="Texto_2485622820" type="Label" parent="." unique_id=721620480]
+offset_left = 815.0
+offset_top = 280.0
+offset_right = 815.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@109" type="Polygon2D" parent="." unique_id=1894086085]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(980, 200, 1040, 200, 1040, 720, 980, 720)
+
+[node name="Texto_1797360813" type="Label" parent="." unique_id=388531109]
+offset_left = 995.0
+offset_top = 280.0
+offset_right = 995.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@110" type="Polygon2D" parent="." unique_id=348582789]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1160, 200, 1220, 200, 1220, 720, 1160, 720)
+
+[node name="Texto_3887460628" type="Label" parent="." unique_id=1322314778]
+offset_left = 1175.0
+offset_top = 280.0
+offset_right = 1175.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@111" type="Polygon2D" parent="." unique_id=49474289]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1340, 200, 1400, 200, 1400, 720, 1340, 720)
+
+[node name="Texto_613239124" type="Label" parent="." unique_id=843513439]
+offset_left = 1355.0
+offset_top = 280.0
+offset_right = 1355.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@112" type="Polygon2D" parent="." unique_id=1946657554]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1520, 200, 1580, 200, 1580, 720, 1520, 720)
+
+[node name="Texto_1633984916" type="Label" parent="." unique_id=1663934129]
+offset_left = 1535.0
+offset_top = 280.0
+offset_right = 1535.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@113" type="Polygon2D" parent="." unique_id=75062160]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1700, 200, 1760, 200, 1760, 720, 1700, 720)
+
+[node name="Texto_2654730708" type="Label" parent="." unique_id=917859072]
+offset_left = 1715.0
+offset_top = 280.0
+offset_right = 1715.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="@Polygon2D@114" type="Polygon2D" parent="." unique_id=181157990]
+z_index = -8
+color = Color(0.08313725, 0.11764706, 0.12549019, 1)
+polygon = PackedVector2Array(1880, 200, 1940, 200, 1940, 720, 1880, 720)
+
+[node name="Texto_1966468701" type="Label" parent="." unique_id=1092194652]
+offset_left = 1895.0
+offset_top = 280.0
+offset_right = 1895.0
+offset_bottom = 280.0
+theme_override_colors/font_color = Color(0.29803923, 0.46666667, 0.47058824, 1)
+theme_override_font_sizes/font_size = 30
+text = "◇
+╬
+◇"
+
+[node name="SueloOeste" type="StaticBody2D" parent="." unique_id=1590147998]
+position = Vector2(0, 620)
+collision_mask = 0
+
+[node name="@CollisionShape2D@115" type="CollisionShape2D" parent="SueloOeste" unique_id=1232714691]
+position = Vector2(520, 70)
+shape = SubResource("RectangleShape2D_jr6sx")
+
+[node name="@Polygon2D@116" type="Polygon2D" parent="SueloOeste" unique_id=1196809540]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 1040, 0, 1040, 140, 0, 140)
+
+[node name="@Line2D@117" type="Line2D" parent="SueloOeste" unique_id=2084544539]
+points = PackedVector2Array(0, 0, 1040, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="SueloEste" type="StaticBody2D" parent="." unique_id=1378511334]
+position = Vector2(1320, 620)
+collision_mask = 0
+
+[node name="@CollisionShape2D@118" type="CollisionShape2D" parent="SueloEste" unique_id=1871838810]
+position = Vector2(340, 70)
+shape = SubResource("RectangleShape2D_ipwt0")
+
+[node name="@Polygon2D@119" type="Polygon2D" parent="SueloEste" unique_id=1948759045]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 680, 0, 680, 140, 0, 140)
+
+[node name="@Line2D@120" type="Line2D" parent="SueloEste" unique_id=480654639]
+points = PackedVector2Array(0, 0, 680, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="LimiteOeste" type="StaticBody2D" parent="." unique_id=651175590]
+position = Vector2(-40, 0)
+collision_mask = 0
+
+[node name="@CollisionShape2D@121" type="CollisionShape2D" parent="LimiteOeste" unique_id=14174939]
+position = Vector2(20, 400)
+shape = SubResource("RectangleShape2D_o24yr")
+
+[node name="@Polygon2D@122" type="Polygon2D" parent="LimiteOeste" unique_id=845619682]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 40, 0, 40, 800, 0, 800)
+
+[node name="@Line2D@123" type="Line2D" parent="LimiteOeste" unique_id=1165299886]
+points = PackedVector2Array(0, 0, 40, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="LimiteEste" type="StaticBody2D" parent="." unique_id=232290517]
+position = Vector2(2000, 0)
+collision_mask = 0
+
+[node name="@CollisionShape2D@124" type="CollisionShape2D" parent="LimiteEste" unique_id=15991222]
+position = Vector2(20, 400)
+shape = SubResource("RectangleShape2D_brnhi")
+
+[node name="@Polygon2D@125" type="Polygon2D" parent="LimiteEste" unique_id=1761540250]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 40, 0, 40, 800, 0, 800)
+
+[node name="@Line2D@126" type="Line2D" parent="LimiteEste" unique_id=1194954193]
+points = PackedVector2Array(0, 0, 40, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="Texto_256990497" type="Label" parent="." unique_id=1875810130]
+offset_left = 45.0
+offset_top = 520.0
+offset_right = 45.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Umbral"
+
+[node name="Mecanismo_puerta_umbral" type="Polygon2D" parent="." unique_id=1981659016]
+position = Vector2(110, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-35, 0, -35, -90, 35, -90, 35, 0, 25, 0, 25, -75, -25, -75, -25, 0)
+
+[node name="Texto_3767960298" type="Label" parent="." unique_id=1711020214]
+offset_left = 675.0
+offset_top = 520.0
+offset_right = 675.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Bendición de las Raíces"
+
+[node name="Mecanismo_bendicion" type="Polygon2D" parent="." unique_id=405139469]
+position = Vector2(740, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-20, 0, -20, -45, 0, -65, 20, -45, 20, 0)
+
+[node name="Texto_2856865008" type="Label" parent="." unique_id=218931418]
+offset_left = 905.0
+offset_top = 520.0
+offset_right = 905.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Haz crecer el puente de raíces"
+
+[node name="Mecanismo_semilla" type="Polygon2D" parent="." unique_id=777060213]
+position = Vector2(970, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-20, 0, -20, -45, 0, -65, 20, -45, 20, 0)
+
+[node name="PuenteRaices" type="StaticBody2D" parent="." unique_id=1422171032]
+visible = false
+position = Vector2(1030, 610)
+collision_layer = 0
+collision_mask = 0
+
+[node name="@CollisionShape2D@127" type="CollisionShape2D" parent="PuenteRaices" unique_id=1980865304]
+position = Vector2(150, 12)
+shape = SubResource("RectangleShape2D_c7m4a")
+one_way_collision = true
+
+[node name="@Polygon2D@128" type="Polygon2D" parent="PuenteRaices" unique_id=1488235485]
+color = Color(0.3372549, 0.5176471, 0.2901961, 1)
+polygon = PackedVector2Array(0, 0, 300, 0, 300, 24, 0, 24)
+
+[node name="@Line2D@129" type="Line2D" parent="PuenteRaices" unique_id=1496283698]
+points = PackedVector2Array(0, 0, 300, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="ParedNatural" type="StaticBody2D" parent="." unique_id=709282651]
+position = Vector2(1540, 420)
+collision_mask = 0
+
+[node name="@CollisionShape2D@130" type="CollisionShape2D" parent="ParedNatural" unique_id=1494572969]
+position = Vector2(17.5, 100)
+shape = SubResource("RectangleShape2D_udmrg")
+
+[node name="@Polygon2D@131" type="Polygon2D" parent="ParedNatural" unique_id=1433590222]
+color = Color(0.20784314, 0.29411766, 0.3137255, 1)
+polygon = PackedVector2Array(0, 0, 35, 0, 35, 200, 0, 200)
+
+[node name="@Line2D@132" type="Line2D" parent="ParedNatural" unique_id=1437750322]
+points = PackedVector2Array(0, 0, 35, 0)
+width = 4.0
+default_color = Color(0.5764706, 0.70980394, 0.6039216, 1)
+
+[node name="Texto_2167247912" type="Label" parent="." unique_id=2076805423]
+offset_left = 1345.0
+offset_top = 520.0
+offset_right = 1345.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Purifica la raíz · E o magia espiritual"
+
+[node name="Mecanismo_purificar" type="Polygon2D" parent="." unique_id=1470024790]
+position = Vector2(1410, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-20, 0, -20, -45, 0, -65, 20, -45, 20, 0)
+
+[node name="Texto_3533655631" type="Label" parent="." unique_id=1078891091]
+offset_left = 1775.0
+offset_top = 520.0
+offset_right = 1775.0
+offset_bottom = 520.0
+theme_override_colors/font_color = Color(0.8509804, 0.9019608, 0.8156863, 1)
+theme_override_font_sizes/font_size = 14
+text = "Cámara de los Ecos"
+
+[node name="Mecanismo_puerta_ecos" type="Polygon2D" parent="." unique_id=830054304]
+position = Vector2(1840, 620)
+color = Color(0.40588236, 0.47058824, 0.48529413, 1)
+polygon = PackedVector2Array(-35, 0, -35, -90, 35, -90, 35, 0, 25, 0, 25, -75, -25, -75, -25, 0)

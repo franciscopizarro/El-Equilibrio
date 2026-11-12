@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://c4nldgf86d3aq"]
+
+[ext_resource type="Script" uid="uid://dvs5ikai620qi" path="res://scripts/merchant_shop.gd" id="1_shop_script"]
+[ext_resource type="PackedScene" uid="uid://dmo8ev1cumdaf" path="res://scenes/characters/comerciante.tscn" id="2_merchant_scene"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pantalla_mercado.tscn" id="4_market_screen"]
+[ext_resource type="Texture2D" uid="uid://b4g16424gvuof" path="res://assets/environment/almacen_fondo_v1.png" id="5_background"]
+[ext_resource type="Texture2D" uid="uid://lm3hy7a45q40" path="res://assets/environment/almacen_primer_plano_v1.png" id="6_foreground"]
+[ext_resource type="Script" uid="uid://dy4eattq1gxkp" path="res://scripts/shop_prop_layout.gd" id="7_prop"]
+[ext_resource type="Script" uid="uid://5msdo7f2r8ek" path="res://scripts/punto_interes_npc.gd" id="8_interes"]
+
+[sub_resource type="RectangleShape2D" id="FloorShape"]
+size = Vector2(639, 41)
+
+[sub_resource type="RectangleShape2D" id="LeftWallShape"]
+size = Vector2(40, 283)
+
+[sub_resource type="RectangleShape2D" id="RightWallShape"]
+size = Vector2(40, 282)
+
+[sub_resource type="RectangleShape2D" id="ExitShape"]
+size = Vector2(85, 279)
+
+[node name="TiendaDelValle" type="Node2D" unique_id=2124174388]
+script = ExtResource("1_shop_script")
+
+[node name="Ambientacion" type="Node2D" parent="." unique_id=78738478]
+
+[node name="Fondo" type="Sprite2D" parent="Ambientacion" unique_id=1988299426]
+z_index = -10
+texture_filter = 2
+position = Vector2(171, 177.99998)
+scale = Vector2(0.37320572, 0.39466795)
+texture = ExtResource("5_background")
+centered = false
+
+[node name="Mostrador" type="Node2D" parent="Ambientacion" unique_id=1961810233]
+z_index = 4
+position = Vector2(900, 540)
+script = ExtResource("7_prop")
+
+[node name="Imagen" type="Sprite2D" parent="Ambientacion/Mostrador" unique_id=1566057474]
+z_index = -14
+texture_filter = 2
+position = Vector2(-496.99997, -190)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("6_foreground")
+centered = false
+region_enabled = true
+region_rect = Rect2(890, 400, 782, 480)
+
+[node name="Cuerpo" type="StaticBody2D" parent="Ambientacion/Mostrador" unique_id=688404454]
+collision_layer = 4
+collision_mask = 2
+
+[node name="Provisiones" type="Node2D" parent="Ambientacion" unique_id=1350217402]
+z_index = 4
+position = Vector2(1140, 540)
+script = ExtResource("7_prop")
+tamano_relativo = 0.16
+region_imagen = Rect2(0, 510, 590, 370)
+apoyo_desde_arriba = 354.0
+cuerpo_en_imagen = Rect2(25, 80, 500, 270)
+
+[node name="Imagen" type="Sprite2D" parent="Ambientacion/Provisiones" unique_id=607620002]
+z_index = -13
+texture_filter = 2
+position = Vector2(-857, -171.99998)
+scale = Vector2(0.16, 0.16)
+texture = ExtResource("6_foreground")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 510, 590, 370)
+
+[node name="PuntoEntradaJugador" type="Marker2D" parent="." unique_id=151225438]
+position = Vector2(346, 414)
+
+[node name="Comerciante" parent="." unique_id=1844761039 instance=ExtResource("2_merchant_scene")]
+position = Vector2(637, 449)
+
+[node name="InterfazMercado" type="CanvasLayer" parent="." unique_id=899205935]
+layer = 30
+
+[node name="PantallaMercado" parent="InterfazMercado" unique_id=675143385 instance=ExtResource("4_market_screen")]
+
+[node name="PisoFisico" type="StaticBody2D" parent="." unique_id=1467002047]
+collision_mask = 2
+
+[node name="ColisionSuelo" type="CollisionShape2D" parent="PisoFisico" unique_id=712674154]
+position = Vector2(467.5, 468.5)
+shape = SubResource("FloorShape")
+
+[node name="ParedFisicaIzquierda" type="StaticBody2D" parent="." unique_id=445786521]
+collision_mask = 2
+
+[node name="ColisionParedIzquierda" type="CollisionShape2D" parent="ParedFisicaIzquierda" unique_id=1211631593]
+position = Vector2(165, 310.5)
+shape = SubResource("LeftWallShape")
+
+[node name="ParedFisicaDerecha" type="StaticBody2D" parent="." unique_id=1162567248]
+collision_mask = 2
+
+[node name="ColisionParedDerecha" type="CollisionShape2D" parent="ParedFisicaDerecha" unique_id=22030455]
+position = Vector2(780, 316)
+shape = SubResource("RightWallShape")
+
+[node name="ZonaSalida" type="Area2D" parent="." unique_id=1059610652]
+collision_layer = 0
+collision_mask = 2
+
+[node name="ColisionSalida" type="CollisionShape2D" parent="ZonaSalida" unique_id=1252485388]
+position = Vector2(183, 313)
+shape = SubResource("ExitShape")
+
+[node name="Interfaz" type="CanvasLayer" parent="." unique_id=1117714039]
+layer = 25
+
+[node name="Indicacion" type="Label" parent="Interfaz" unique_id=842538093]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 652.0
+offset_bottom = 696.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(1, 0.86, 0.55, 1)
+theme_override_font_sizes/font_size = 25
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RevisarProvisiones" type="Marker2D" parent="." unique_id=1403925052]
+position = Vector2(520, 447)
+script = ExtResource("8_interes")
+comentario = "Conviene revisar las provisiones antes de que llegue otro viajero."

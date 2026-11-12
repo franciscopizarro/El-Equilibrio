@@ -1,0 +1,16 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment_component.gd" id="1_equipment_component"]
+[ext_resource type="Resource" path="res://data/equipment/slots/casco.tres" id="3_casco"]
+[ext_resource type="Resource" path="res://data/equipment/slots/hombros.tres" id="4_hombros"]
+[ext_resource type="Resource" path="res://data/equipment/slots/pecho.tres" id="5_pecho"]
+[ext_resource type="Resource" path="res://data/equipment/slots/manos.tres" id="6_manos"]
+[ext_resource type="Resource" path="res://data/equipment/slots/piernas.tres" id="7_piernas"]
+[ext_resource type="Resource" path="res://data/equipment/slots/botas.tres" id="8_botas"]
+[ext_resource type="Resource" path="res://data/equipment/slots/arma.tres" id="9_arma"]
+[ext_resource type="Resource" path="res://data/equipment/slots/escudo.tres" id="10_escudo"]
+
+[node name="Equipo" type="Node"]
+script = ExtResource("1_equipment_component")
+slot_definitions = Array[Resource]([ExtResource("3_casco"), ExtResource("4_hombros"), ExtResource("5_pecho"), ExtResource("6_manos"), ExtResource("7_piernas"), ExtResource("8_botas"), ExtResource("9_arma"), ExtResource("10_escudo")])
+starting_equipment = {"arma": "espada_nahui"}

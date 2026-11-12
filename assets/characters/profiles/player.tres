@@ -1,0 +1,13 @@
+[gd_resource type="Resource" format=3 uid="uid://brdv2p5uca881"]
+
+[ext_resource type="Script" uid="uid://bcciwh581adnh" path="res://scripts/actor_visual_profile.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://0h3qgxlssm5c" path="res://assets/characters/player/spritecook/player_frames.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite_frames = ExtResource("2")
+source_credit = "SpriteCook; base ad53fe8e; idle 877dd999; caminar b2b1bdd7; salto 1e35b906; ataque 6b93c9d0. Arte temporal, detalles en assets/characters/player/spritecook/README.md"
+sprite_faces_right = true
+world_offset = Vector2(-37, -73)
+world_scale = Vector2(0.6229508, 0.6024591)
+top_down_offset = Vector2(-36, -36)

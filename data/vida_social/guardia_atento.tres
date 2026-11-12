@@ -1,0 +1,20 @@
+[gd_resource type="Resource" load_steps=12 format=3]
+[ext_resource type="Script" path="res://scripts/perfil_vida_social.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="tipo"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/rio_y_cosechas.tres" id="2"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/sello_cripta.tres" id="3"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/enfermedad_guardiana.tres" id="4"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/rumores_valle.tres" id="5"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/busqueda_fruta.tres" id="6"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/fruta_recuperada.tres" id="7"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/fruta_conservada.tres" id="8"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/jefe_derrotado.tres" id="9"]
+[ext_resource type="Resource" path="res://data/conversaciones_ambientales/alerta_agresion.tres" id="alerta"]
+[resource]
+script = ExtResource("1")
+radio_paseo = 650.0
+velocidad_paseo = 44.0
+conversaciones = Array[ExtResource("tipo")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("alerta")])
+
+longitud_minima_recorrido = 180.0
+diferencia_altura_maxima = 180.0

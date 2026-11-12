@@ -1,0 +1,231 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/merchant_market_screen.gd" id="1_market_script"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/panel_principal_recortado.tres" id="2_panel"]
+[ext_resource type="Texture2D" path="res://assets/ui/inventario/boton_cerrar_recortado.tres" id="3_close"]
+
+[sub_resource type="StyleBoxFlat" id="TradeNormal"]
+bg_color = Color(0.06, 0.10, 0.08, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.55, 0.42, 0.23, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+
+[sub_resource type="StyleBoxFlat" id="TradeHover"]
+bg_color = Color(0.12, 0.22, 0.16, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.80, 0.65, 0.35, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_left = 5
+corner_radius_bottom_right = 5
+[node name="PantallaMercado" type="Control" groups=["pantallas_objetos"]]
+process_mode = 3
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_market_script")
+
+[node name="Sombra" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0.015, 0.025, 0.04, 0.84)
+
+[node name="Panel" type="TextureRect" parent="."]
+layout_mode = 1
+offset_left = 60.0
+offset_top = 32.0
+offset_right = 1220.0
+offset_bottom = 688.0
+texture = ExtResource("2_panel")
+expand_mode = 1
+texture_filter = 2
+mouse_filter = 2
+
+[node name="Titulo" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 110.0
+offset_top = 58.0
+offset_right = 1000.0
+offset_bottom = 94.0
+theme_override_colors/font_color = Color(0.95, 0.87, 0.69, 1)
+theme_override_font_sizes/font_size = 25
+text = "MERCADO DE IVO"
+
+[node name="Cerrar" type="TextureButton" parent="Panel"]
+layout_mode = 0
+offset_left = 1030.0
+offset_top = 54.0
+offset_right = 1072.0
+offset_bottom = 96.0
+texture_normal = ExtResource("3_close")
+ignore_texture_size = true
+stretch_mode = 0
+texture_filter = 2
+tooltip_text = "Cerrar mercado"
+
+[node name="Columnas" type="Control" parent="Panel"]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 108.0
+offset_right = 1120.0
+offset_bottom = 594.0
+
+[node name="InventarioNahui" type="Control" parent="Panel/Columnas"]
+layout_mode = 0
+offset_right = 324.0
+offset_bottom = 450.0
+
+[node name="TituloNahui" type="Label" parent="Panel/Columnas/InventarioNahui"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 320.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.45, 0.84, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "NAHUI · TU MOCHILA"
+
+[node name="OroNahui" type="Label" parent="Panel/Columnas/InventarioNahui"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 30.0
+offset_right = 320.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.95, 0.87, 0.69, 1)
+text = "ORO DE NAHUI: 0"
+
+[node name="ScrollNahui" type="ScrollContainer" parent="Panel/Columnas/InventarioNahui"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 62.0
+offset_right = 324.0
+offset_bottom = 440.0
+horizontal_scroll_mode = 0
+
+[node name="ListaNahui" type="GridContainer" parent="Panel/Columnas/InventarioNahui/ScrollNahui"]
+size_flags_horizontal = 3
+size_flags_vertical = 0
+columns = 4
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="InventarioComerciante" type="Control" parent="Panel/Columnas"]
+layout_mode = 0
+offset_left = 700.0
+offset_right = 1040.0
+offset_bottom = 450.0
+
+[node name="TituloComerciante" type="Label" parent="Panel/Columnas/InventarioComerciante"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 320.0
+offset_bottom = 24.0
+theme_override_colors/font_color = Color(0.45, 0.84, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "IVO · MERCADERÍA"
+
+[node name="OroComerciante" type="Label" parent="Panel/Columnas/InventarioComerciante"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 30.0
+offset_right = 320.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.95, 0.87, 0.69, 1)
+text = "ORO DE IVO: 0"
+
+[node name="ScrollComerciante" type="ScrollContainer" parent="Panel/Columnas/InventarioComerciante"]
+layout_mode = 0
+offset_left = 0.0
+offset_top = 62.0
+offset_right = 324.0
+offset_bottom = 440.0
+horizontal_scroll_mode = 0
+
+[node name="ListaComerciante" type="GridContainer" parent="Panel/Columnas/InventarioComerciante/ScrollComerciante"]
+size_flags_horizontal = 3
+size_flags_vertical = 0
+columns = 4
+theme_override_constants/h_separation = 8
+theme_override_constants/v_separation = 8
+
+[node name="Mensaje" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 538.0
+offset_right = 1100.0
+offset_bottom = 574.0
+theme_override_colors/font_color = Color(0.95, 0.87, 0.69, 1)
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Detalle" type="VBoxContainer" parent="Panel"]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 150.0
+offset_right = 680.0
+offset_bottom = 490.0
+theme_override_constants/separation = 14
+
+[node name="Operacion" type="Label" parent="Panel/Detalle"]
+text = "SELECCIONÁ UN OBJETO"
+horizontal_alignment = 1
+theme_override_colors/font_color = Color(0.45, 0.84, 0.78, 1)
+
+[node name="Icono" type="TextureRect" parent="Panel/Detalle"]
+custom_minimum_size = Vector2(128, 128)
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Nombre" type="Label" parent="Panel/Detalle"]
+text = "Tu mochila e Ivo"
+horizontal_alignment = 1
+autowrap_mode = 2
+theme_override_font_sizes/font_size = 20
+theme_override_colors/font_color = Color(0.95, 0.87, 0.69, 1)
+
+[node name="Precio" type="Label" parent="Panel/Detalle"]
+text = "Elegí una casilla para ver su precio."
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Accion" type="Button" parent="Panel/Detalle"]
+custom_minimum_size = Vector2(0, 42)
+disabled = true
+text = "COMPRAR / VENDER"
+theme_override_styles/normal = SubResource("TradeNormal")
+theme_override_styles/hover = SubResource("TradeHover")
+theme_override_styles/pressed = SubResource("TradeHover")
+theme_override_styles/focus = SubResource("TradeHover")
+
+[node name="Ayuda" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 580.0
+offset_right = 1030.0
+offset_bottom = 602.0
+text = "Seleccioná una casilla · Cada operación intercambia una unidad · Esc para cerrar"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 13
+
+

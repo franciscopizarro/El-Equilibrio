@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="PerfilDialogoNPC" format=3 uid="uid://lngkaj4pr4tu"]
+
+[ext_resource type="Script" uid="uid://cbxwxm83biyy" path="res://scripts/npc_dialogue_profile.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id_personaje = "guardian"
+clave_nombre = "GUARDIAN_NAME"
+lineas_evento = Array[String](["DIALOGUE_GUARDIAN_REQUEST_1", "DIALOGUE_GUARDIAN_REQUEST_2", "DIALOGUE_GUARDIAN_REQUEST_3", "DIALOGUE_GUARDIAN_NO_FRUIT_1", "DIALOGUE_GUARDIAN_NO_FRUIT_2", "DIALOGUE_GUARDIAN_REPEAT_1", "DIALOGUE_GUARDIAN_CHOICE_1", "DIALOGUE_GUARDIAN_RESULT_YES", "DIALOGUE_GUARDIAN_RESULT_NO", "DIALOGUE_GUARDIAN_CORRUPTION_1", "DIALOGUE_GUARDIAN_CORRUPTION_2", "DIALOGUE_GUARDIAN_CORRUPTION_3", "DIALOGUE_GUARDIAN_REFUSAL_1", "DIALOGUE_GUARDIAN_REFUSAL_2", "DIALOGUE_GUARDIAN_SWORD_GIFT"])

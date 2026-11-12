@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3]
+[ext_resource type="Script" path="res://scripts/npc_profile.gd" id="1"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/corrupted_placeholder.tres" id="2"]
+[ext_resource type="Resource" path="res://data/dialogues/guardian.tres" id="3"]
+[resource]
+script = ExtResource("1")
+id_personaje = "guardian_corrupted"
+clave_nombre = "NPC_GUARDIAN_CORRUPTED_NAME"
+perfil_dialogo = ExtResource("3")
+perfil_visual = ExtResource("2")
+perfil_visual_corrupto = ExtResource("2")
+vida_maxima = 150.0
+aliento_maximo = 100.0
+mana_maximo = 100.0
+velocidad_movimiento = 88.0
+danio_ataque = 12.0
+velocidad_patrulla = 42.0
+afinidad_inicial_jugador = "hostil"
+es_guardiana = true
+escala_personaje = Vector2(1.5, 1.5)
+
+recuerdos_iniciales = Array[String]([])

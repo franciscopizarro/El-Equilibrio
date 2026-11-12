@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/conversacion_ambiental.gd" id="1"]
+[resource]
+script = ExtResource("1")
+titulo = "La fruta recuperada"
+roles_iniciador = Array[String]([])
+roles_acompanante = Array[String]([])
+banderas_necesarias = Array[String](["fruit_taken"])
+banderas_excluidas = Array[String](["fruit_choice_resolved"])
+prioridad = 2
+lineas = Array[String](["Me dijeron que Nahui encontró la fruta.", "Encontrarla no demuestra que pueda curar a la Guardiana.", "Es verdad. Espero que se tome tiempo para decidir.", "Yo también. Todavía sabemos muy poco."])
+
+hechos_compartidos = Array[String](["fruit_taken"])

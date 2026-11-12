@@ -1,0 +1,306 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://do70r3kq2elqb"]
+
+[ext_resource type="Texture2D" uid="uid://crgdjimce5m7g" path="res://assets/characters/guardian/lpc/sheets/attack.png" id="attack"]
+[ext_resource type="Texture2D" uid="uid://dg1ejw6pm6ydn" path="res://assets/characters/guardian/lpc/sheets/cast.png" id="cast"]
+[ext_resource type="Texture2D" uid="uid://d2mroyhjxnj58" path="res://assets/characters/guardian/lpc/sheets/gesture.png" id="gesture"]
+[ext_resource type="Texture2D" uid="uid://c4vrtcqi0n8dy" path="res://assets/characters/guardian/lpc/sheets/hurt.png" id="hurt"]
+[ext_resource type="Texture2D" uid="uid://bilehj5dsnj18" path="res://assets/characters/guardian/lpc/sheets/idle.png" id="idle"]
+[ext_resource type="Texture2D" uid="uid://b8jg3qkojb8mx" path="res://assets/characters/guardian/lpc/sheets/jump.png" id="jump"]
+[ext_resource type="Texture2D" uid="uid://dl6wrgc3sex0t" path="res://assets/characters/guardian/lpc/sheets/walk.png" id="walk"]
+
+[sub_resource type="AtlasTexture" id="attack_0"]
+atlas = ExtResource("attack")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="attack_1"]
+atlas = ExtResource("attack")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="attack_2"]
+atlas = ExtResource("attack")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="attack_3"]
+atlas = ExtResource("attack")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="attack_4"]
+atlas = ExtResource("attack")
+region = Rect2(256, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="attack_5"]
+atlas = ExtResource("attack")
+region = Rect2(320, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_0"]
+atlas = ExtResource("cast")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_1"]
+atlas = ExtResource("cast")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_2"]
+atlas = ExtResource("cast")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_3"]
+atlas = ExtResource("cast")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_4"]
+atlas = ExtResource("cast")
+region = Rect2(256, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_5"]
+atlas = ExtResource("cast")
+region = Rect2(320, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="cast_6"]
+atlas = ExtResource("cast")
+region = Rect2(384, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="gesture_0"]
+atlas = ExtResource("gesture")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="gesture_1"]
+atlas = ExtResource("gesture")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="gesture_2"]
+atlas = ExtResource("gesture")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="hurt_0"]
+atlas = ExtResource("hurt")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="hurt_1"]
+atlas = ExtResource("hurt")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="hurt_2"]
+atlas = ExtResource("hurt")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="hurt_3"]
+atlas = ExtResource("hurt")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="hurt_4"]
+atlas = ExtResource("hurt")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="idle_0"]
+atlas = ExtResource("idle")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="idle_1"]
+atlas = ExtResource("idle")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="jump_0"]
+atlas = ExtResource("jump")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="jump_1"]
+atlas = ExtResource("jump")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="jump_2"]
+atlas = ExtResource("jump")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="jump_3"]
+atlas = ExtResource("jump")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="jump_4"]
+atlas = ExtResource("jump")
+region = Rect2(256, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_0"]
+atlas = ExtResource("walk")
+region = Rect2(0, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_1"]
+atlas = ExtResource("walk")
+region = Rect2(64, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_2"]
+atlas = ExtResource("walk")
+region = Rect2(128, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_3"]
+atlas = ExtResource("walk")
+region = Rect2(192, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_4"]
+atlas = ExtResource("walk")
+region = Rect2(256, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_5"]
+atlas = ExtResource("walk")
+region = Rect2(320, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_6"]
+atlas = ExtResource("walk")
+region = Rect2(384, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_7"]
+atlas = ExtResource("walk")
+region = Rect2(448, 64, 64, 64)
+
+[sub_resource type="AtlasTexture" id="walk_8"]
+atlas = ExtResource("walk")
+region = Rect2(512, 64, 64, 64)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("attack_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("attack_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("attack_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("attack_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("attack_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("attack_5")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("cast_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("cast_6")
+}],
+"loop": 0,
+"name": &"cast",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("gesture_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("gesture_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("gesture_2")
+}],
+"loop": 0,
+"name": &"gesture",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("hurt_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("hurt_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("hurt_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("hurt_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("hurt_4")
+}],
+"loop": 2,
+"name": &"hurt",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("idle_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("idle_1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("jump_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("jump_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("jump_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("jump_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("jump_4")
+}],
+"loop": 0,
+"name": &"jump",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("walk_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_7")
+}, {
+"duration": 1.0,
+"texture": SubResource("walk_8")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 9.0
+}]

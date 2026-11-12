@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Texture2D" uid="uid://bphdvx72xsi01" path="res://assets/environment/templo_portal.png" id="1_portal"]
+
+[node name="PortalTemplo" type="Node2D"]
+z_index = -6
+
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(-627, -1136)
+texture = ExtResource("1_portal")
+centered = false

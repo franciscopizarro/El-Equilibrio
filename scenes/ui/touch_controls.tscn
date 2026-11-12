@@ -1,0 +1,319 @@
+[gd_scene format=3 uid="uid://ci583fiwfwoxq"]
+
+[ext_resource type="Script" uid="uid://d21d3muutgsrx" path="res://scripts/touch_controls.gd" id="1_controls_script"]
+[ext_resource type="Script" path="res://scripts/touch_action_button.gd" id="2_button_script"]
+[ext_resource type="PackedScene" path="res://scenes/components/debug_panel.tscn" id="3_debug_panel"]
+
+[ext_resource type="Texture2D" path="res://assets/ui/hud/aro_control.png" id="4_ring"]
+[ext_resource type="Texture2D" path="res://assets/ui/hud/medallon_guardian.png" id="5_knob"]
+
+[sub_resource type="StyleBoxTexture" id="StickBaseStyle"]
+texture = ExtResource("4_ring")
+modulate_color = Color(1.0, 1.0, 1.0, 0.75)
+
+[sub_resource type="StyleBoxTexture" id="StickKnobStyle"]
+texture = ExtResource("5_knob")
+modulate_color = Color(1.0, 1.0, 1.0, 0.92)
+
+[sub_resource type="StyleBoxTexture" id="TouchButtonNormal"]
+texture = ExtResource("4_ring")
+modulate_color = Color(1.0, 1.0, 1.0, 0.92)
+
+[sub_resource type="StyleBoxTexture" id="TouchButtonPressed"]
+texture = ExtResource("4_ring")
+modulate_color = Color(1.3, 1.2, 1.0, 1.0)
+
+[node name="ControlesTactiles" type="CanvasLayer" unique_id=1136333452]
+layer = 20
+script = ExtResource("1_controls_script")
+
+[node name="ControlesDebug" parent="." instance=ExtResource("3_debug_panel")]
+canvas_layer = 40
+
+[node name="Interfaz" type="Control" parent="." unique_id=1542121882]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Palanca" type="Control" parent="Interfaz" unique_id=23016765]
+layout_mode = 1
+anchors_preset = 0
+mouse_filter = 2
+anchor_left = 0.12
+anchor_right = 0.12
+anchor_top = 0.80
+anchor_bottom = 0.80
+
+[node name="Base" type="Panel" parent="Interfaz/Palanca" unique_id=1655298618]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -68.0
+offset_top = -68.0
+offset_right = 68.0
+offset_bottom = 68.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StickBaseStyle")
+
+[node name="Perilla" type="Panel" parent="Interfaz/Palanca/Base" unique_id=632682273]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -29.0
+offset_top = -29.0
+offset_right = 29.0
+offset_bottom = 29.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StickKnobStyle")
+
+[node name="BotonMagia2" type="Button" parent="Interfaz" unique_id=211907420]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "2"
+script = ExtResource("2_button_script")
+behavior = 5
+action_name = &"magic_2"
+magic_slot = 1
+anchor_left = 0.92
+anchor_right = 0.92
+anchor_top = 0.6
+anchor_bottom = 0.6
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+
+[node name="BotonMagia1" type="Button" parent="Interfaz" unique_id=498210200]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "1"
+script = ExtResource("2_button_script")
+behavior = 5
+action_name = &"magic_1"
+anchor_left = 0.82
+anchor_right = 0.82
+anchor_top = 0.7
+anchor_bottom = 0.7
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+
+[node name="BotonAtaque" type="Button" parent="Interfaz" unique_id=2048475501]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "⚔"
+script = ExtResource("2_button_script")
+behavior = 1
+action_name = &"attack"
+anchor_left = 0.92
+anchor_right = 0.92
+anchor_top = 0.81
+anchor_bottom = 0.81
+offset_left = -42.0
+offset_top = -42.0
+offset_right = 42.0
+offset_bottom = 42.0
+custom_minimum_size = Vector2(84, 84)
+
+[node name="BotonInteractuar" type="Button" parent="Interfaz" unique_id=330956058]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "E"
+script = ExtResource("2_button_script")
+behavior = 2
+action_name = &"interact"
+anchor_left = 0.82
+anchor_right = 0.82
+anchor_top = 0.9
+anchor_bottom = 0.9
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+
+[node name="BotonInventario" type="Button" parent="Interfaz" unique_id=1262350709]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 20
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "I"
+script = ExtResource("2_button_script")
+behavior = 3
+action_name = &"inventory"
+anchor_left = 0.92
+anchor_right = 0.92
+anchor_top = 0.3
+anchor_bottom = 0.3
+offset_left = -27.0
+offset_top = -27.0
+offset_right = 27.0
+offset_bottom = 27.0
+custom_minimum_size = Vector2(54, 54)
+
+[node name="BotonPausa" type="Button" parent="Interfaz" unique_id=487923917]
+layout_mode = 1
+anchors_preset = 1
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "Ⅱ"
+script = ExtResource("2_button_script")
+behavior = 4
+action_name = &"pause"
+anchor_left = 0.975
+anchor_right = 0.975
+anchor_top = 0.3
+anchor_bottom = 0.3
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
+custom_minimum_size = Vector2(48, 48)
+
+[node name="BotonCorrer" type="Button" parent="Interfaz"]
+layout_mode = 1
+anchors_preset = -1
+focus_mode = 0
+mouse_filter = 2
+tooltip_text = "Correr: activar o desactivar"
+theme_override_colors/font_color = Color(0.95, 0.91, 0.78, 1)
+theme_override_font_sizes/font_size = 13
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "»"
+script = ExtResource("2_button_script")
+behavior = 7
+action_name = &"sprint"
+anchor_left = 0.25
+anchor_right = 0.25
+anchor_top = 0.86
+anchor_bottom = 0.86
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+
+[node name="CerrarInventario" type="Button" parent="Interfaz" unique_id=951632009]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.89
+anchor_top = 0.096
+anchor_right = 0.89
+anchor_bottom = 0.096
+offset_left = -36.0
+offset_top = -36.0
+offset_right = 36.0
+offset_bottom = 36.0
+focus_mode = 0
+mouse_filter = 2
+toggle_mode = true
+flat = true
+script = ExtResource("2_button_script")
+behavior = 6
+
+
+
+[node name="BotonCuracion" type="Button" parent="Interfaz"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72
+anchor_right = 0.72
+anchor_top = 0.68
+anchor_bottom = 0.68
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.7, 0.65, 1)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "POCIÓN"
+script = ExtResource("2_button_script")
+behavior = 8
+action_name = &"curar"
+tooltip_text = "Usar poción de curación · F"
+
+[node name="BotonMana" type="Button" parent="Interfaz"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.72
+anchor_right = 0.72
+anchor_top = 0.85
+anchor_bottom = 0.85
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+custom_minimum_size = Vector2(64, 64)
+focus_mode = 0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.65, 0.85, 1, 1)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("TouchButtonNormal")
+theme_override_styles/pressed = SubResource("TouchButtonPressed")
+toggle_mode = true
+text = "MANÁ"
+script = ExtResource("2_button_script")
+behavior = 9
+action_name = &"pocion_mana"
+tooltip_text = "Poción de maná · G"

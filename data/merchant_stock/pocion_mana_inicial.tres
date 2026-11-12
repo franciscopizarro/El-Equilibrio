@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/merchant_stock_entry.gd" id="1"]
+[ext_resource type="Resource" path="res://data/items/pocion_mana.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+ficha_objeto = ExtResource("2")
+cantidad = 10
+revision_incorporacion = 3

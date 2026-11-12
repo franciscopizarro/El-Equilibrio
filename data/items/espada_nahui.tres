@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="FichaObjeto" format=3 uid="uid://gb77mpj2dn0w"]
+
+[ext_resource type="Script" uid="uid://datlcjr5rus5x" path="res://scripts/item_definition.gd" id="1_item_definition"]
+[ext_resource type="Texture2D" uid="uid://bfhw6tdg0inmc" path="res://assets/items/cascos/CascoEspada.png" id="1_vx5sv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l2x1x"]
+atlas = ExtResource("1_vx5sv")
+region = Rect2(110, 48.5, 108, 125)
+
+[resource]
+script = ExtResource("1_item_definition")
+id = &"espada_nahui"
+nombre_objeto = "Espada de Nahui"
+descripcion = "Arma inicial. Su daño aumenta con la fuerza; sus costos se ajustan en esta ficha."
+categoria = "equipamiento"
+tamano_maximo_pila = 1
+ranura_equipo = "arma"
+danio_base_arma = 20.0
+atributo_escalado_arma = "fuerza"
+coeficiente_escalado_arma = 0.5
+costo_aliento_ataque = 18.0
+costo_aliento_espiritu = 0.0
+costo_mana_espiritu = 10.0
+costo_aliento_agua = 0.0
+costo_mana_agua = 15.0
+icono = SubResource("AtlasTexture_l2x1x")

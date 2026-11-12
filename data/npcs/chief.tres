@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="PerfilPersonajeNPC" format=3 uid="uid://bni0gte5aag8h"]
+
+[ext_resource type="Script" uid="uid://dfjavofowbom3" path="res://scripts/npc_profile.gd" id="1"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/village_chief.tres" id="2"]
+[ext_resource type="Resource" path="res://data/dialogues/chief.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/corrupted_placeholder.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+id_personaje = "chief"
+clave_nombre = "NPC_CHIEF_NAME"
+perfil_dialogo = ExtResource("3")
+perfil_visual = ExtResource("2")
+perfil_visual_corrupto = ExtResource("4")
+vida_maxima = 200.0
+aliento_maximo = 120.0
+danio_ataque = 24.0
+es_minijefe = true
+escala_personaje = Vector2(2, 2)
+
+recuerdos_iniciales = Array[String](["rumor_fruta", "sello_cripta"])

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3 uid="uid://b6go6ha564gk"]
+
+[ext_resource type="Script" uid="uid://bcciwh581adnh" path="res://scripts/actor_visual_profile.gd" id="1"]
+[ext_resource type="SpriteFrames" uid="uid://do70r3kq2elqb" path="res://assets/characters/guardian/lpc/guardian_frames.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+sprite_frames = ExtResource("2")
+source_credit = "LPC Sprite Generator; reemplazo planificado"
+world_offset = Vector2(-48, -93)
+world_scale = Vector2(1.5, 1.5)

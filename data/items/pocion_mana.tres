@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="FichaPocionMana" format=3]
+
+[ext_resource type="Script" path="res://scripts/ficha_pocion_mana.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/mana_100.tres" id="2"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/mana_075.tres" id="3"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/mana_050.tres" id="4"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/mana_025.tres" id="5"]
+[ext_resource type="Texture2D" path="res://assets/items/pociones/mana_000.tres" id="6"]
+
+[resource]
+script = ExtResource("1")
+texturas_cargas = Array[Texture2D]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6")])
+id = &"pocion_mana"
+nombre_objeto = "Poción de maná"
+descripcion = "Cuatro usos por frasco. Cada uso recupera un 5 % del maná máximo por segundo durante 7 segundos."
+categoria = "consumible"
+apilable = true
+se_puede_usar = true
+precio = 15
+precio_compra_jugador = 15
+precio_venta_jugador = 0
+icono = ExtResource("2")

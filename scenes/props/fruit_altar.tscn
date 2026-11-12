@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[node name="AltarFruta" type="Node2D"]
+z_index = 12
+z_as_relative = false
+
+[node name="Base" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-66, 0, 66, 0, 58, -13, -58, -13)
+color = Color(0.188235, 0.235294, 0.203922, 1)
+
+[node name="Pedestal" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-49, -13, 49, -13, 40, -52, -40, -52)
+color = Color(0.458824, 0.419608, 0.345098, 1)
+
+[node name="FrentePedestal" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-34, -18, 34, -18, 27, -47, -27, -47)
+color = Color(0.321569, 0.380392, 0.32549, 1)
+
+[node name="BordeSuperior" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-57, -52, 57, -52, 68, -64, -68, -64)
+color = Color(0.768627, 0.647059, 0.466667, 1)
+
+[node name="Superficie" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-52, -54, 52, -54, 58, -60, -58, -60)
+color = Color(0.878431, 0.764706, 0.545098, 1)
+
+[node name="Simbolo" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(0, -46, -11, -32, 0, -20, 11, -32)
+color = Color(0.211765, 0.784314, 0.666667, 1)
+
+[node name="LuzSimbolo" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-3, -43, 3, -43, 3, -22, -3, -22)
+color = Color(0.54902, 0.898039, 0.741176, 1)

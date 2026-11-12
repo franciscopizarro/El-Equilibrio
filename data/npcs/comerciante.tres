@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PerfilPersonajeNPC" format=3 uid="uid://cyafkexonntrj"]
+
+[ext_resource type="Script" uid="uid://dfjavofowbom3" path="res://scripts/npc_profile.gd" id="1"]
+[ext_resource type="Resource" uid="uid://dn08orxuwu2qy" path="res://assets/characters/profiles/aspecto_comerciante.tres" id="2"]
+[ext_resource type="Resource" path="res://data/dialogues/dialogo_comerciante.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/characters/profiles/corrupted_placeholder.tres" id="4"]
+
+[ext_resource type="Resource" path="res://data/vida_social/mercader_curioso.tres" id="5_social"]
+
+[ext_resource type="Resource" path="res://data/personalidades/equilibrado.tres" id="6_reaccion"]
+[resource]
+script = ExtResource("1")
+id_personaje = "merchant"
+clave_nombre = "NPC_MERCHANT_NAME"
+perfil_dialogo = ExtResource("3")
+perfil_visual = ExtResource("2")
+perfil_visual_corrupto = ExtResource("4")
+velocidad_patrulla = 36.0
+rango_patrulla = 220.0
+duracion_pausa_patrulla = 1.2
+
+perfil_vida_social = ExtResource("5_social")
+
+recuerdos_iniciales = Array[String](["rumor_fruta"])
+
+perfil_reacciones = ExtResource("6_reaccion")

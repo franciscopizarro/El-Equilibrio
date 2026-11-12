@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://cschn6h6u71co"]
+
+[ext_resource type="Script" uid="uid://cbgdepq7m7wl1" path="res://scripts/player.gd" id="1_player_script"]
+[ext_resource type="Resource" uid="uid://brdv2p5uca881" path="res://assets/characters/profiles/player.tres" id="2_visual_profile"]
+[ext_resource type="Script" uid="uid://cnw4uyub1jqpv" path="res://scripts/actor_visual.gd" id="3_actor_visual_script"]
+[ext_resource type="SpriteFrames" uid="uid://0h3qgxlssm5c" path="res://assets/characters/player/spritecook/player_frames.tres" id="4_sprite_frames"]
+[ext_resource type="Script" uid="uid://cd3hm7oo3jxew" path="res://scripts/visibility_culled_animated_sprite.gd" id="5_culled_sprite_script"]
+[ext_resource type="PackedScene" path="res://scenes/components/inventory_component.tscn" id="6_inventory_component"]
+[ext_resource type="PackedScene" path="res://scenes/components/equipment_component.tscn" id="7_equipment_component"]
+[ext_resource type="PackedScene" path="res://scenes/components/interaction_controller.tscn" id="8_interaction_controller"]
+[ext_resource type="Script" uid="uid://dawbvs23lxprc" path="res://scripts/player_state_machine.gd" id="9_states"]
+[ext_resource type="Script" uid="uid://durbtj7e4s038" path="res://scripts/player_animation_rule.gd" id="10_rule"]
+[ext_resource type="Resource" path="res://data/player/apariencia_casco_cuero.tres" id="11_helmet_appearance"]
+[ext_resource type="Resource" path="res://data/player/apariencia_espada_nahui.tres" id="12_sword_appearance"]
+[ext_resource type="Resource" path="res://data/player/apariencia_casco_espada.tres" id="13_combo_appearance"]
+[ext_resource type="PackedScene" path="res://scenes/components/componente_curacion.tscn" id="14_curacion"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/componente_mana.tscn" id="15_mana"]
+
+[ext_resource type="PackedScene" path="res://scenes/components/contexto_npcs.tscn" id="16_contexto"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_gwvgh"]
+radius = 19.31
+height = 75.86
+
+[sub_resource type="Resource" id="Rule_idle"]
+script = ExtResource("10_rule")
+
+[sub_resource type="Resource" id="Rule_walk"]
+script = ExtResource("10_rule")
+estado = "Caminar"
+animacion = &"walk"
+
+[sub_resource type="Resource" id="Rule_run"]
+script = ExtResource("10_rule")
+estado = "Correr"
+animacion = &"run"
+respaldo = &"walk"
+
+[sub_resource type="Resource" id="Rule_walk_to_run"]
+script = ExtResource("10_rule")
+estado = "Caminar a correr"
+animacion = &"walk_to_run"
+respaldo = &"run"
+escala = Vector2(0.2, 0.2)
+
+[sub_resource type="Resource" id="Rule_rise"]
+script = ExtResource("10_rule")
+estado = "Subida"
+animacion = &"jump"
+respaldo = &"jump"
+
+[sub_resource type="Resource" id="Rule_fall"]
+script = ExtResource("10_rule")
+estado = "Caída"
+animacion = &"jump"
+respaldo = &"jump"
+
+[sub_resource type="Resource" id="Rule_land"]
+script = ExtResource("10_rule")
+estado = "Aterrizaje"
+animacion = &"land"
+
+[sub_resource type="Resource" id="Rule_run_to_jump"]
+script = ExtResource("10_rule")
+estado = "Carrera a salto"
+animacion = &"run_to_jump"
+respaldo = &"jump"
+escala = Vector2(0.2, 0.2)
+
+[sub_resource type="Resource" id="Rule_fall_to_run"]
+script = ExtResource("10_rule")
+estado = "Caída a carrera"
+animacion = &"fall_to_run"
+respaldo = &"run"
+escala = Vector2(0.2, 0.2)
+
+[sub_resource type="Resource" id="Rule_fall_to_walk"]
+script = ExtResource("10_rule")
+estado = "Salto a caminar"
+animacion = &"fall_to_walk"
+respaldo = &"walk"
+escala = Vector2(0.2, 0.2)
+
+[sub_resource type="Resource" id="Rule_attack"]
+script = ExtResource("10_rule")
+estado = "Ataque"
+animacion = &"attack"
+
+[sub_resource type="Resource" id="Rule_cast"]
+script = ExtResource("10_rule")
+estado = "Lanzar magia"
+animacion = &"cast"
+
+[sub_resource type="Resource" id="Rule_hurt"]
+script = ExtResource("10_rule")
+estado = "Recibir daño"
+animacion = &"hurt"
+
+[sub_resource type="Resource" id="Rule_death"]
+script = ExtResource("10_rule")
+estado = "Muerte"
+animacion = &"death"
+
+[node name="Nahui" type="CharacterBody2D" unique_id=1223996116]
+z_index = 2
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_player_script")
+perfil_visual = ExtResource("2_visual_profile")
+apariencias_equipo = Array[Resource]([ExtResource("11_helmet_appearance"), ExtResource("12_sword_appearance"), ExtResource("13_combo_appearance")])
+mana_maximo = 100.0
+regeneracion_mana = 1.0
+
+[node name="ColisionCuerpo" type="CollisionShape2D" parent="." unique_id=1164241753]
+position = Vector2(0, -33.5)
+shape = SubResource("CapsuleShape2D_gwvgh")
+
+[node name="Inventario" parent="." unique_id=1745607319 instance=ExtResource("6_inventory_component")]
+
+[node name="Equipo" parent="." unique_id=1317149088 instance=ExtResource("7_equipment_component")]
+starting_equipment = {}
+
+[node name="ControladorInteracciones" parent="." unique_id=1001188920 instance=ExtResource("8_interaction_controller")]
+
+[node name="Presentacion" type="Node2D" parent="." unique_id=2041686369]
+z_index = 1
+script = ExtResource("3_actor_visual_script")
+sprite_frames = ExtResource("4_sprite_frames")
+sprite_offset = Vector2(-37, -73)
+sprite_scale = Vector2(0.6229508, 0.6024591)
+desplazamiento_pies_salto_px = 4.43
+salto_por_altura = true
+altura_referencia_salto_px = 67.0
+mascara_suelo_salto = 5
+fotogramas_subida = PackedInt32Array(0, 1, 2, 3, 4)
+fotogramas_bajada = PackedInt32Array(4, 5, 6)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Presentacion" unique_id=1474787619]
+texture_filter = 1
+position = Vector2(-30.999996, -65)
+scale = Vector2(0.53, 0.53)
+sprite_frames = ExtResource("4_sprite_frames")
+animation = &"jump"
+frame = 6
+frame_progress = 1.0
+centered = false
+script = ExtResource("5_culled_sprite_script")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1729825636]
+offset = Vector2(0, -25)
+zoom = Vector2(2, 2)
+limit_left = 0
+limit_top = -360
+limit_right = 5400
+limit_bottom = 1200
+
+[node name="Estados" type="Node" parent="." unique_id=409563240]
+script = ExtResource("9_states")
+animaciones = Array[ExtResource("10_rule")]([SubResource("Rule_idle"), SubResource("Rule_walk"), SubResource("Rule_run"), SubResource("Rule_walk_to_run"), SubResource("Rule_rise"), SubResource("Rule_fall"), SubResource("Rule_land"), SubResource("Rule_run_to_jump"), SubResource("Rule_fall_to_run"), SubResource("Rule_fall_to_walk"), SubResource("Rule_attack"), SubResource("Rule_cast"), SubResource("Rule_hurt"), SubResource("Rule_death")])
+
+[node name="Curacion" parent="." unique_id=1608053707 instance=ExtResource("14_curacion")]
+
+[node name="RecuperacionMana" parent="." instance=ExtResource("15_mana")]
+
+[node name="ContextoNPC" parent="." instance=ExtResource("16_contexto")]

@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/inventory_component.gd" id="1_inventory_component"]
+[ext_resource type="Resource" path="res://data/items/item_catalog.tres" id="2_item_catalog"]
+
+[node name="Inventario" type="Node"]
+script = ExtResource("1_inventory_component")
+catalogo_objetos = ExtResource("2_item_catalog")
